@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Missões da Atalaia em Missões - CNPJ 36.617.964/0001-20. Conheça nossas frentes missionárias, ações sociais, cronograma e como participar." />
+  <title>Missões | Atalaia em Missões</title>
+
+  <!-- Favicon em PNG -->
+  <link id="dynamic-favicon" rel="icon" type="image/png" sizes="32x32" href="ATALAIA2.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="ATALAIA2.png" />
+  <link rel="apple-touch-icon" href="ATALAIA2.png" />
+  <link rel="shortcut icon" href="ATALAIA2.png" />
+
+  <!-- Fontes e Ícones -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Oswald:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- Folha de estilo base e específica da página de Missões -->
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="missoes.css" />
+</head>
+<body id="topo">
+
+  <!-- Barra Superior Institucional (Mesma da Index) -->
+  <div class="top-utility-bar">
+    <div class="container top-utility-inner">
+      <div class="top-utility-left">
+        <span class="badge-live">ATALAIA EM MISSÕES</span>
+        <span class="cnpj-text">Endereço: <strong>Rua Joana D'Arc, bairro Nossa Senhora de Fátima</strong></span>
+      </div>
+      <div class="top-utility-right">
+        <a href="Index.html#transparencia-mapa">Transparência</a>
+        <span>•</span>
+        <a href="Index.html#como-ajudar">Como Ajudar</a>
+        <span>•</span>
+        <a href="contato.html">Contato</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navegação Principal (Mesma da Index) -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="Index.html" class="brand-logo" aria-label="Atalaia em Missões - Início">
+        <img
+          src="ATALAIA1.png"
+          alt="Logo Atalaia em Missões"
+          class="brand-logo-img"
+        />
+        <span class="brand-text">
+          <span class="brand-title">ATALAIA</span>
+          <span class="brand-subtitle">EM MISSÕES</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="Index.html">Início</a>
+        <a href="doacoes.html">Doar</a>
+        <a href="imagens.html">Galeria</a>
+        <a href="Index.html#transparencia-mapa">Sobre</a>
+        <a href="contato.html">Contato</a>
+        <a href="missoes.html" class="active" aria-current="page">Missões</a>
+        <a href="Bíblia.html">|Bíblia</a>
+      </nav>
+
+      <!-- Barra de Busca Animada na Nav -->
+      <div class="nav-search-wrap" id="navSearchWrap">
+        <form class="nav-search-form" id="navSearchForm" role="search" aria-label="Buscar missões">
+          <button type="button" class="nav-search-trigger" id="navSearchTrigger" aria-label="Expandir barra de busca">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+          <input
+            type="search"
+            id="navSearchInput"
+            class="nav-search-input"
+            placeholder="Buscar missão ou cidade..."
+            autocomplete="off"
+          />
+          <button type="button" class="nav-search-clear" id="navSearchClear" aria-label="Limpar busca">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </form>
+      </div>
+
+      <!-- Redes Sociais na Nav -->
+      <div class="nav-socials" aria-label="Redes sociais">
+        <a href="https://www.instagram.com/atalaiaemmissoes/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://www.facebook.com/atalaiaemmissao" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="doacoes.html" class="btn-nav-donate">
+          <i class="fa-solid fa-heart"></i> DOE AGORA
+        </a>
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Abrir menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+<!-- Barra de Agenda da Próxima Missão (Logo Abaixo da Nav) -->
+  <section class="mission-ticker-bar" aria-label="Agenda da próxima missão">
+    <div class="container mission-ticker-inner">
+      <div class="mission-emblems">
+        <div class="emblem-circle emblem-blue" title="Campo Missionário MG">
+          <i class="fa-solid fa-location-dot"></i>
+        </div>
+      </div>
+
+      <div class="mission-schedule-info">
+        <div class="mission-meta-line">
+          <span>MISSÃO BAHIA 2027</span>
+          <span class="meta-pipe">|</span>
+          <span>De 14 de Janeiro</span>
+          <span class="meta-pipe">|</span>
+          <span>Até 25 de Janeiro</span>
+        </div>
+        <div class="mission-location-line">
+          SALVADOR • ANDORINHA
+        </div>
+      </div>
+
+      <a href="Voluntários.html" class="btn-mission-action">
+        PARTICIPAR
+      </a>
+
+      <button
+        type="button"
+        class="btn-next-missions"
+        id="toggleAgendaBtn"
+        aria-expanded="false"
+        aria-controls="upcomingMissionsDrawer"
+      >
+        <span class="next-missions-label">
+          PRÓXIMAS<br />MISSÕES
+        </span>
+        <span class="next-missions-circle">
+          <i class="fa-solid fa-chevron-down"></i>
+        </span>
+      </button>
+    </div>
+
+        <!-- Gaveta Expansível com a Agenda de Próximas Missões -->
+    <div class="upcoming-missions-drawer" id="upcomingMissionsDrawer" aria-hidden="true">
+      <div class="container upcoming-missions-grid">
+        <div class="agenda-item">
+          <span class="agenda-date">PRÓXIMA MISSÃO</span>
+          <strong>SEM PREVISÃO</strong>
+          <small>SEM PREVISÃO</small>
+        </div>
+        <div class="agenda-item">
+          <span class="agenda-date">PRÓXIMA MISSÃO</span>
+          <strong>SEM PREVISÃO</strong>
+          <small>SEM PREVISÃO</small>
+        </div>
+        <div class="agenda-item">
+          <span class="agenda-date">PRÓXIMA MISSÃO</span>
+          <strong>SEM PREVISÃO</strong>
+          <small>SEM PREVISÃO</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hero Cinematográfico da Página de Missões -->
+  <section class="missoes-hero">
+    <div class="hero-glow-orb orb-1" aria-hidden="true"></div>
+    <div class="hero-glow-orb orb-2" aria-hidden="true"></div>
+    <div class="hero-grid-pattern" aria-hidden="true"></div>
+
+    <div class="container missoes-hero-grid">
+      <div class="missoes-hero-copy anim-fade-up">
+        <span class="kicker-badge"><i class="fa-solid fa-compass"></i> FRENTES MISSIONÁRIAS • ATALAIA</span>
+        <h1>LEVANDO <span class="text-gradient-blue">ESPERANÇA</span> E A PALAVRA ONDE MAIS PRECISA.</h1>
+        <p>
+          A <strong>Atalaia em Missões</strong> (CNPJ <strong>36.617.964/0001-20</strong>) mobiliza voluntários,
+          mantenedores e intercessores para transformar realidades através do Evangelho, da assistência social
+          e do discipulado contínuo.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="#catalogo-missoes" class="btn-hero-primary">
+            Explorar Missões <i class="fa-solid fa-arrow-down"></i>
+          </a>
+          <a href="Voluntários.html" class="btn-hero-glass">
+            Seja voluntário(a) <i class="fa-solid fa-heart"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Painel de Métricas Animadas -->
+      <div class="missoes-metrics-panel anim-fade-up delay-1">
+        <div class="metric-card">
+          <div class="metric-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+          <div>
+            <strong class="counter-num" data-target="14">0</strong><span class="metric-plus">+</span>
+            <small>Frentes & Cidades Alcançadas</small>
+          </div>
+        </div>
+
+        <div class="metric-card">
+          <div class="metric-icon"><i class="fa-solid fa-people-carry-box"></i></div>
+          <div>
+            <strong class="counter-num" data-target="1200">0</strong><span class="metric-plus">+</span>
+            <small>Famílias & Crianças Atendidas</small>
+          </div>
+        </div>
+
+        <div class="metric-card">
+          <div class="metric-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+          <div>
+            <strong class="counter-num" data-target="100">0</strong><span class="metric-plus">%</span>
+            <small>Compromisso & Transparência</small>
+          </div>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       4 PARTES IGUAIS AO PRINT (CARDS HORIZONTAIS COM EMBLEMA SALIENTE)
+       Para personalizar cada parte, troque as imagens e textos abaixo
+       ===================================================================== -->
+  <section class="featured-four-section" aria-label="Especiais em destaque">
+    <div class="container">
+      <div class="section-header-centered anim-reveal">
+        <span class="pill-subtitle">CONHEÇA NOSSAS FRENTES</span>
+        <h2>Nossas Missões</h2>
+        <p>Selecione um dos quatro pilares abaixo para filtrar e acompanhar cada área de atuação.</p>
+      </div>
+
+      <div class="four-banners-grid">
+
+        <!-- PARTE 1 -->
+        <article class="special-banner-card theme-blue-1 anim-reveal" data-filter="campo">
+          <div class="banner-card-surface" style="background-image: url('foto1.jpg');"></div>
+          <div class="banner-shine" aria-hidden="true"></div>
+          <div class="banner-emblem-3d">
+            <img src="Logo BAHIA Oficial.png" alt="Especial Missão Andorinha" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+            <div class="emblem-badge-fallback"><i class="fa-solid fa-earth-americas"></i></div>
+          </div>
+          <div class="banner-info-wrap">
+            <h3>MISSÃO BAHIA</h3>
+            <div class="banner-line"></div>
+            <p>Cidade de Salvador e Andorinha</p>
+          </div>
+        </article>
+
+        <!-- PARTE 2 -->
+        <article class="special-banner-card theme-blue-2 anim-reveal" data-filter="social">
+          <div class="banner-card-surface" style="background-image: url('foto4.jpg');"></div>
+          <div class="banner-shine" aria-hidden="true"></div>
+          <div class="banner-emblem-3d">
+            <img src="BH BRANCO.png" alt="Especial Ação Social" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+            <div class="emblem-badge-fallback"><i class="fa-solid fa-hands-holding-heart"></i></div>
+          </div>
+          <div class="banner-info-wrap">
+            <h3>MISSÃO BELO HORIZONTE</h3>
+            <div class="banner-line"></div>
+            <p>Cestas básicas, cuidado familiar e assistência humanitária.</p>
+          </div>
+        </article>
+
+        <!-- PARTE 3 -->
+        <article class="special-banner-card theme-blue-3 anim-reveal" data-filter="formacao">
+          <div class="banner-card-surface" style="background-image: url('foto11.jpg');"></div>
+          <div class="banner-shine" aria-hidden="true"></div>
+          <div class="banner-emblem-3d">
+            <img src="Logo Missão Rio de Janeiro.png" alt="Especial Liderança e Estudo" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+            <div class="emblem-badge-fallback"><i class="fa-solid fa-book-bible"></i></div>
+          </div>
+          <div class="banner-info-wrap">
+            <h3>MISSÃO RIO DE JANEIRO</h3>
+            <div class="banner-line"></div>
+            <p>Estudo da Palavra, discipulado e preparo de equipes.</p>
+          </div>
+        </article>
+
+        <!-- PARTE 4 -->
+        <article class="special-banner-card theme-blue-4 anim-reveal" data-filter="infancia">
+          <div class="banner-card-surface" style="background-image: url('foto9.jpg');"></div>
+          <div class="banner-shine" aria-hidden="true"></div>
+          <div class="banner-emblem-3d">
+            <img src="CRIANÇAS 2.png" alt="Especial Crianças e Futuro" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';" />
+            <div class="emblem-badge-fallback"><i class="fa-solid fa-children"></i></div>
+          </div>
+          <div class="banner-info-wrap">
+            <h3>ATALAIA KIDS</h3>
+            <div class="banner-line"></div>
+            <p>Acolhimento infantil, recreação educativa e ensino com amor.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Catálogo Interativo de Missões -->
+  <section class="missoes-catalogo-section" id="catalogo-missoes">
+    <div class="container">
+      <div class="catalogo-header anim-reveal">
+        <div>
+          <span class="pill-subtitle">PORTFÓLIO MISSIONÁRIO</span>
+          <h2>Missões Realizadas e Programadas</h2>
+        </div>
+
+        <div class="filter-tabs" id="filterPills" role="tablist">
+          <button type="button" class="filter-pill active" data-category="todas">Todas as Missões</button>
+          <button type="button" class="filter-pill" data-category="campo">Campo & Viagens</button>
+          <button type="button" class="filter-pill" data-category="social">Ação Social</button>
+          <button type="button" class="filter-pill" data-category="formacao">Liderança & Estudo</button>
+          <button type="button" class="filter-pill" data-category="infancia">Crianças</button>
+        </div>
+      </div>
+
+      <div class="missoes-cards-grid" id="missoesGrid">
+
+        <!-- Missão 1 -->
+        <article class="missao-card anim-reveal" data-category="campo" data-search="missao andorinha bahia 2027 evangelismo">
+          <div class="missao-thumb">
+            <img src="foto12.jpg" alt="Missão Andorinha 2027" />
+            <span class="status-chip chip-upcoming"><i class="fa-solid fa-clock"></i> 16 a 26 Jan 2027</span>
+          </div>
+          <div class="missao-content">
+            <span class="missao-region"><i class="fa-solid fa-location-dot"></i> Andorinha • Bahia</span>
+            <h3>Missão Andorinha 2027</h3>
+            <p>
+              Expedição missionária com evangelismo de casa em casa, cultos comunitários, visitas às famílias
+              e fortalecimento das igrejas locais.
+            </p>
+            <div class="missao-tags">
+              <span>Evangelismo</span>
+              <span>Visitação</span>
+              <span>Equipe em Campo</span>
+            </div>
+            <button type="button" class="btn-missao-action" data-missao="Missão Andorinha 2027 (BA)">
+              <a href="Voluntários.html">Participe</a> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Missão 2 -->
+        <article class="missao-card anim-reveal" data-category="social" data-search="vale do jequitinhonha minas gerais acao social mantimentos">
+          <div class="missao-thumb">
+            <img src="foto2.jpg" alt="Missão Vale do Jequitinhonha" />
+            <span class="status-chip chip-upcoming"><i class="fa-solid fa-clock"></i> 12 Dez 2026</span>
+          </div>
+          <div class="missao-content">
+            <span class="missao-region"><i class="fa-solid fa-location-dot"></i> Vale do Jequitinhonha • MG</span>
+            <h3>Missão Regional Jequitinhonha</h3>
+            <p>
+              Ação social integrada com entrega de cestas básicas, kits de higiene, atendimento fraterno
+              e suporte contínuo às famílias cadastradas.
+            </p>
+            <div class="missao-tags">
+              <span>Cestas Básicas</span>
+              <span>Assistência</span>
+              <span>Minas Gerais</span>
+            </div>
+            <button type="button" class="btn-missao-action" data-missao="Missão Regional Jequitinhonha (MG)">
+              <a href="Voluntários.html">Participe</a> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Missão 3 -->
+        <article class="missao-card anim-reveal" data-category="infancia" data-search="natal solidario norte de minas criancas recreacao">
+          <div class="missao-thumb">
+            <img src="foto3.jpg" alt="Natal Solidário Norte de Minas" />
+            <span class="status-chip chip-upcoming"><i class="fa-solid fa-clock"></i> 19 Dez 2026</span>
+          </div>
+          <div class="missao-content">
+            <span class="missao-region"><i class="fa-solid fa-location-dot"></i> Norte de Minas • MG</span>
+            <h3>Natal Solidário & Crianças</h3>
+            <p>
+              Mobilização dedicada às crianças com recreação educativa, histórias bíblicas, distribuição de
+              brinquedos, alimentação e acolhimento familiar.
+            </p>
+            <div class="missao-tags">
+              <span>Infância</span>
+              <span>Recreação</span>
+              <span>Comunidade</span>
+            </div>
+            <button type="button" class="btn-missao-action" data-missao="Natal Solidário Norte de Minas (MG)">
+              <a href="Voluntários.html">Participe</a> <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </article>
+
+        <!-- Missão 4 -->
+        <article class="missao-card anim-reveal" data-category="formacao" data-search="formacao lideranca estudo palavra belo horizonte zona da mata">
+          <div class="missao-thumb">
+            <img src="foto5.jpg" alt="Capacitação de Líderes e Estudo" />
+            <span class="status-chip chip-active"><i class="fa-solid fa-circle-check"></i> Em Andamento</span>
+          </div>
+          <div class="missao-content">
+            <span class="missao-region"><i class="fa-solid fa-location-dot"></i> Belo Horizonte & Zona da Mata • MG</span>
+            <h3>Escola de Líderes & Estudo</h3>
+            <p>
+              Capacitação bíblica e prática para novos voluntários, líderes locais e equipes que desejam
+              servir com excelência no campo missionário.
+            </p>
+            <div class="missao-tags">
+              <span>Estudo Bíblico</span>
+              <span>Liderança</span>
+              <span>Discipulado</span>
+            </div>
+            <button type="button" class="btn-missao-action" data-missao="Escola de Líderes & Estudo (MG)">
+              <a href="Voluntários.html">Participe</a> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Missão 5 -->
+        <article class="missao-card anim-reveal" data-category="campo" data-search="missao sertao nordeste evangelho oracao">
+          <div class="missao-thumb">
+            <img src="foto7.jpg" alt="Missão no Sertão" />
+            <span class="status-chip chip-active"><i class="fa-solid fa-circle-check"></i> Frente Ativa</span>
+          </div>
+          <div class="missao-content">
+            <span class="missao-region"><i class="fa-solid fa-location-dot"></i> Sertão & Nordeste • Brasil</span>
+            <h3>Missão Sertão & Presença</h3>
+            <p>
+              Cooperação com obreiros locais no interior nordestino, levando apoio espiritual, literatura
+              bíblica e auxílio emergencial às comunidades.
+            </p>
+            <div class="missao-tags">
+              <span>Sertão</span>
+              <span>Oração</span>
+              <span>Apoio Local</span>
+            </div>
+            <button type="button" class="btn-missao-action" data-missao="Missão Sertão & Presença">
+            <a href="Voluntários.html">Participe</a> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Missão 6 -->
+        <article class="missao-card anim-reveal" data-category="social" data-search="rede de mantenedores belo horizonte rio de janeiro doacoes">
+          <div class="missao-thumb">
+            <img src="foto6.jpg" alt="Rede de Mantenedores e Apoio" />
+            <span class="status-chip chip-active"><i class="fa-solid fa-circle-check"></i> Permanente</span>
+          </div>
+          <div class="missao-content">
+            <span class="missao-region"><i class="fa-solid fa-location-dot"></i> BH • RJ • Regiões Parceiras</span>
+            <h3>Rede de Mantenedores & Apoio</h3>
+            <p>
+              Sustento logístico e financeiro que mantém nossas viagens, doações e projetos funcionando
+              o ano inteiro com total transparência.
+            </p>
+            <div class="missao-tags">
+              <span>Mantenedores</span>
+              <span>Transparência</span>
+              <span>Ano Todo</span>
+            </div>
+            <button type="button" class="btn-missao-action" data-missao="Rede de Mantenedores & Apoio">
+             <a href="Voluntários.html">Participe</a> <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Linha do Tempo: Como Funciona uma Expedição -->
+  <section class="expedicao-steps-section">
+    <div class="container">
+      <div class="section-header-centered light anim-reveal">
+        <span class="pill-subtitle dark">PASSO A PASSO</span>
+        <h2>Como Atuamos em Cada Missão</h2>
+        <p>Organização, oração e responsabilidade institucional do início ao pós-campo.</p>
+      </div>
+
+      <div class="steps-timeline-grid">
+        <div class="step-box anim-reveal">
+          <span class="step-number">01</span>
+          <h4>Mapeamento & Oração</h4>
+          <p>Identificamos as necessidades reais da comunidade junto às lideranças locais.</p>
+        </div>
+
+        <div class="step-box anim-reveal">
+          <span class="step-number">02</span>
+          <h4>Preparo & Arrecadação</h4>
+          <p>Mobilizamos voluntários, mantimentos, materiais de estudo e recursos logísticos.</p>
+        </div>
+
+        <div class="step-box anim-reveal">
+          <span class="step-number">03</span>
+          <h4>Presença em Campo</h4>
+          <p>Realizamos visitas, evangelismo, ações sociais e atividades com crianças e famílias.</p>
+        </div>
+
+        <div class="step-box anim-reveal">
+          <span class="step-number">04</span>
+          <h4>Acompanhamento</h4>
+          <p>Mantemos o vínculo com a igreja local e prestamos contas aos nossos apoiadores.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé (Mesmo da Index) -->
+  <footer class="site-footer" id="contato">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand-logo">
+          <div class="brand-text">
+            <span class="brand-title">ATALAIA</span>
+            <span class="brand-subtitle">EM MISSÕES</span>
+          </div>
+        </div>
+        <p>
+          Instituição comprometida com missões, cuidado humano e transparência.
+          <br />ENDEREÇO: <strong>Rua Nossa Senhora de Fátima, Belo Horizonte, CEP: 30230-000</strong> • Minas Gerais, Brasil.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <a href="Index.html">Início</a>
+        <a href="doacoes.html">Doar</a>
+        <a href="imagens.html">Galeria</a>
+        <a href="Missoes.html">Missões</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contato</a>
+        <a href="Bíblia.html">Bíblia</a>
+
+      </div>
+
+      <div class="footer-contact">
+        <h4>Atendimento</h4>
+        <p><i class="fa-solid fa-building-columns"></i> Casa Internacional de Missoes</p>
+        <p><i class="fa-solid fa-map-pin"></i> Belo Horizonte — MG</p>
+        <a href="https://wa.me/5531975697406?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20Atalaia%20em%20Miss%C3%B5es%20(CNPJ%2036.617.964%2F0001-20)." target="_blank" rel="noopener noreferrer" class="footer-wa-link">
+          <i class="fa-brands fa-whatsapp"></i> Falar no WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© <span id="currentYear"></span> Atalaia em Missões. Todos os direitos reservados.</span>
+        <span>Instituição sem fins lucrativos.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Interativo da Missão -->
+  <div class="modal-backdrop" id="missaoModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="missaoModalTitle">
+      <button type="button" class="modal-close" id="closeMissaoModal" aria-label="Fechar janela">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <span class="modal-badge"><i class="fa-solid fa-compass"></i> ATALAIA EM MISSÕES</span>
+      <h3 id="missaoModalTitle">Participar ou Apoiar</h3>
+      <p class="modal-desc">
+        Você selecionou: <strong id="missaoSelecionadaNome" class="modal-amount">Missão Andorinha 2027 (BA)</strong>.
+      </p>
+
+      <div class="modal-pix-box">
+        <small>CNPJ Institucional para apoio direto via PIX:</small>
+        <div class="modal-pix-line">
+          <span><strong>36.617.964/0001-20</strong></span>
+          <button type="button" id="copyModalCnpj" class="btn-mini-copy">Copiar CNPJ</button>
+        </div>
+        <small class="modal-hint">Ou envie uma mensagem no WhatsApp para se inscrever como voluntário.</small>
+      </div>
+
+      <div class="modal-actions">
+        <a id="missaoWhatsappLink" href="https://wa.me/5531975697406" target="_blank" rel="noopener noreferrer" class="btn-modal-primary">
+          <i class="fa-brands fa-whatsapp"></i> Falar no WhatsApp Sobre Esta Missão
+        </a>
+        <a href="doacoes.html" class="btn-modal-secondary">
+          Ir para Página de Doação
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Botões Flutuantes -->
+  <button type="button" class="floating-top-btn" id="scrollTopBtn" aria-label="Subir ao topo" title="Subir ao topo">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <a
+    href="https://wa.me/5531975694706?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20as%20miss%C3%B5es%20da%20Atalaia%20em%20Miss%C3%B5es%20(CNPJ%2036.617.964%2F0001-20)."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-whatsapp-btn"
+    aria-label="Falar pelo WhatsApp"
+    title="Falar pelo WhatsApp"
+  >
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script>
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Fallback do favicon
+    const faviconLink = document.getElementById('dynamic-favicon');
+    const testFavicon = new Image();
+    testFavicon.onerror = () => {
+      const svgFallback = `
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+          <rect width="64" height="64" rx="14" fill="#070b12"/>
+          <circle cx="32" cy="32" r="20" fill="none" stroke="#2563eb" stroke-width="5"/>
+          <polygon points="32,16 38,32 32,48 26,32" fill="#ffffff"/>
+        </svg>`;
+      faviconLink.href = 'data:image/svg+xml,' + encodeURIComponent(svgFallback.trim());
+    };
+    testFavicon.src = 'ATALAIA2.png';
+
+    // Menu Mobile
+    const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+    const navLinks = document.getElementById('navLinks');
+    mobileMenuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      const icon = mobileMenuToggle.querySelector('i');
+      icon.classList.toggle('fa-bars');
+      icon.classList.toggle('fa-xmark');
+    });
+
+        // Barra de Agenda Próximas Missões
+    const toggleAgendaBtn = document.getElementById('toggleAgendaBtn');
+    const upcomingMissionsDrawer = document.getElementById('upcomingMissionsDrawer');
+    toggleAgendaBtn.addEventListener('click', () => {
+      const isOpen = upcomingMissionsDrawer.classList.toggle('open');
+      toggleAgendaBtn.classList.toggle('open', isOpen);
+      toggleAgendaBtn.setAttribute('aria-expanded', String(isOpen));
+      upcomingMissionsDrawer.setAttribute('aria-hidden', String(!isOpen));
+    });
+
+    // Busca e Filtros
+    const filterPills = document.querySelectorAll('.filter-pill');
+    const missaoCards = document.querySelectorAll('.missao-card');
+    const navSearchForm = document.getElementById('navSearchForm');
+    const navSearchTrigger = document.getElementById('navSearchTrigger');
+    const navSearchInput = document.getElementById('navSearchInput');
+    const navSearchClear = document.getElementById('navSearchClear');
+
+    let activeCategory = 'todas';
+
+    function applyMissionFilters() {
+      const term = navSearchInput.value.trim().toLowerCase();
+      navSearchClear.classList.toggle('has-text', term.length > 0);
+
+      missaoCards.forEach(card => {
+        const cat = card.dataset.category;
+        const searchBlob = (card.dataset.search + ' ' + card.textContent).toLowerCase();
+        const matchesCat = activeCategory === 'todas' || cat === activeCategory;
+        const matchesTerm = !term || searchBlob.includes(term);
+
+        if (matchesCat && matchesTerm) {
+          card.style.display = 'flex';
+          requestAnimationFrame(() => card.classList.add('in-view'));
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    }
+
+    filterPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        filterPills.forEach(p => p.classList.remove('active'));
+        pill.classList.add('active');
+        activeCategory = pill.dataset.category;
+        applyMissionFilters();
+      });
+    });
+
+    // Clicar nos 4 banners especiais filtra e rola suavemente
+    document.querySelectorAll('.special-banner-card').forEach(banner => {
+      banner.addEventListener('click', () => {
+        const targetCat = banner.dataset.filter;
+        const matchingPill = document.querySelector(`.filter-pill[data-category="${targetCat}"]`);
+        if (matchingPill) {
+          matchingPill.click();
+          document.getElementById('catalogo-missoes').scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+
+    navSearchTrigger.addEventListener('click', () => {
+      if (!navSearchForm.classList.contains('expanded')) {
+        navSearchForm.classList.add('expanded');
+        setTimeout(() => navSearchInput.focus(), 140);
+      } else {
+        navSearchInput.focus();
+      }
+    });
+
+    navSearchInput.addEventListener('blur', () => {
+      if (!navSearchInput.value.trim()) {
+        setTimeout(() => navSearchForm.classList.remove('expanded'), 160);
+      }
+    });
+
+    navSearchInput.addEventListener('input', applyMissionFilters);
+    navSearchClear.addEventListener('click', () => {
+      navSearchInput.value = '';
+      applyMissionFilters();
+      navSearchInput.focus();
+    });
+
+    navSearchForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      applyMissionFilters();
+      document.getElementById('catalogo-missoes').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    // Modal de Missão
+    const missaoModal = document.getElementById('missaoModal');
+    const closeMissaoModal = document.getElementById('closeMissaoModal');
+    const missaoSelecionadaNome = document.getElementById('missaoSelecionadaNome');
+    const missaoWhatsappLink = document.getElementById('missaoWhatsappLink');
+
+    document.querySelectorAll('.btn-missao-action').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const nomeMissao = btn.dataset.missao;
+        missaoSelecionadaNome.textContent = nomeMissao;
+        const msg = encodeURIComponent(
+          `Olá! Tenho interesse em participar ou apoiar a "${nomeMissao}" da Atalaia em Missões (CNPJ 36.617.964/0001-20).`
+        );
+        missaoWhatsappLink.href = `https://wa.me/5531975697406?text=${msg}`;
+        missaoModal.classList.add('open');
+        missaoModal.setAttribute('aria-hidden', 'false');
+      });
+    });
+
+    document.getElementById('copyModalCnpj').addEventListener('click', function () {
+      navigator.clipboard?.writeText('36.617.964/0001-20').catch(() => {});
+      this.textContent = 'Copiado!';
+      setTimeout(() => (this.textContent = 'Copiar CNPJ'), 2000);
+    });
+
+    function hideMissaoModal() {
+      missaoModal.classList.remove('open');
+      missaoModal.setAttribute('aria-hidden', 'true');
+    }
+
+    closeMissaoModal.addEventListener('click', hideMissaoModal);
+    missaoModal.addEventListener('click', (e) => {
+      if (e.target === missaoModal) hideMissaoModal();
+    });
+
+    // Contadores Numéricos Animados no Hero
+    document.querySelectorAll('.counter-num').forEach(el => {
+      const target = Number(el.dataset.target);
+      const duration = 1500;
+      const startTime = performance.now();
+
+      function updateCounter(now) {
+        const progress = Math.min((now - startTime) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        el.textContent = Math.floor(eased * target).toLocaleString('pt-BR');
+        if (progress < 1) requestAnimationFrame(updateCounter);
+      }
+      requestAnimationFrame(updateCounter);
+    });
+
+    // Scroll Reveal Escalonado
+    const revealItems = document.querySelectorAll('.anim-reveal');
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry, index) => {
+          if (entry.isIntersecting) {
+            setTimeout(() => {
+              entry.target.classList.add('in-view');
+            }, index * 85);
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    revealItems.forEach(item => revealObserver.observe(item));
+
+    // Botão Flutuante Subir ao Topo
+    const scrollTopBtn = document.getElementById('scrollTopBtn');
+    window.addEventListener('scroll', () => {
+      scrollTopBtn.classList.toggle('visible', window.scrollY > 320);
+    });
+    scrollTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>

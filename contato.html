@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Fale Conosco — Atalaia em Missões (CNPJ 36.617.964/0001-20). Endereço, WhatsApp e formulário de contato." />
+  <title>Contato | Atalaia em Missões</title>
+
+  <!-- Favicon PNG + SVG inline -->
+  <link rel="icon" type="image/png" href="ATALAIA2.png" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070b12'/%3E%3Cpath d='M32 10L50 22v20L32 54 14 42V22l18-12z' fill='none' stroke='%2338bdf8' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='8' fill='%232563eb'/%3E%3C/svg%3E"
+  />
+
+  <!-- Fontes e Ícones -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- CSS separado da página de contato -->
+  <link rel="stylesheet" href="contato.css" />
+</head>
+<body id="topo">
+
+  <!-- Barra de progresso ao rolar -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Barra Superior Institucional -->
+  <div class="top-utility-bar">
+    <div class="container top-utility-inner">
+      <div class="top-utility-left">
+        <span class="badge-live">JESUS TE AMA!</span>
+        <span class="cnpj-text">Missão: <strong>Nosso foco é pregar o evangelho de Jesus.</strong></span>
+      </div>
+      <div class="top-utility-right">
+        <a href="sobre.html">Transparência</a>
+        <span>•</span>
+        <a href="index.html#como-ajudar">Como Ajudar</a>
+        <span>•</span> 
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navegação Principal -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo" aria-label="Atalaia em Missões - Início">
+        <span class="brand-logo-frame">
+          <img
+            src="ATALAIA1.png"
+            alt="Logo Atalaia em Missões"
+            class="brand-logo-img js-brand-logo-img"
+          />
+          <svg class="brand-logo-fallback" viewBox="0 0 48 48" width="38" height="38" aria-hidden="true">
+            <rect x="2" y="2" width="44" height="44" rx="11" fill="#070b12" stroke="#2563eb" stroke-width="2.5" />
+            <polygon points="24,9 38,18 38,30 24,39 10,30 10,18" fill="none" stroke="#38bdf8" stroke-width="2.4" />
+            <circle cx="24" cy="24" r="6" fill="#2563eb" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">ATALAIA</span>
+          <span class="brand-subtitle">EM MISSÕES</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="doacoes.html">Doar</a>
+        <a href="imagens.html">Galeria</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html" class="active" aria-current="page">Contato</a>
+        <a href="missoes.html">Missões</a>
+        <a href="Bíblia.html">|Bíblia</a>
+      </nav>
+
+      <!-- Redes Sociais na Nav -->
+      <div class="nav-socials" aria-label="Redes sociais">
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="index.html#doacao-section" class="btn-nav-donate">
+          <i class="fa-solid fa-heart"></i> DOE AGORA
+          <span class="btn-shine-sweep" aria-hidden="true"></span>
+        </a>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Abrir menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Barra de Agenda da Próxima Missão (Logo Abaixo da Nav) -->
+  <section class="mission-ticker-bar" aria-label="Agenda da próxima missão">
+    <div class="container mission-ticker-inner">
+      <div class="mission-emblems">
+        <div class="emblem-circle emblem-blue" title="Campo Missionário MG">
+          <i class="fa-solid fa-location-dot"></i>
+        </div>
+      </div>
+
+      <div class="mission-schedule-info">
+        <div class="mission-meta-line">
+          <span>MISSÃO BAHIA 2027</span>
+          <span class="meta-pipe">|</span>
+          <span>De 14 de Janeiro</span>
+          <span class="meta-pipe">|</span>
+          <span>Até 25 de Janeiro</span>
+        </div>
+        <div class="mission-location-line">
+          SALVADOR • ANDORINHA
+        </div>
+      </div>
+
+      <a href="Voluntários.html" class="btn-mission-action">
+        PARTICIPAR
+      </a>
+
+      <button
+        type="button"
+        class="btn-next-missions"
+        id="toggleAgendaBtn"
+        aria-expanded="false"
+        aria-controls="upcomingMissionsDrawer"
+      >
+        <span class="next-missions-label">
+          PRÓXIMAS<br />MISSÕES
+        </span>
+        <span class="next-missions-circle">
+          <i class="fa-solid fa-chevron-down"></i>
+        </span>
+      </button>
+    </div>
+
+    <!-- Gaveta Expansível com a Agenda de Próximas Missões -->
+    <div class="upcoming-missions-drawer" id="upcomingMissionsDrawer" aria-hidden="true">
+      <div class="container upcoming-missions-grid">
+        <div class="agenda-item">
+          <span class="agenda-date">PRÓXIMA MISSÃO</span>
+          <strong>SEM PREVISÃO</strong>
+          <small>SEM PREVISÃO</small>
+        </div>
+        <div class="agenda-item">
+          <span class="agenda-date">PRÓXIMA MISSÃO</span>
+          <strong>SEM PREVISÃO</strong>
+          <small>SEM PREVISÃO</small>
+        </div>
+        <div class="agenda-item">
+          <span class="agenda-date">PRÓXIMA MISSÃO</span>
+          <strong>SEM PREVISÃO</strong>
+          <small>SEM PREVISÃO</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conteúdo Principal -->
+  <main class="contact-page">
+
+    <!-- Hero Animado da Página de Contato -->
+    <section class="contact-hero">
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+
+      <div class="container contact-hero-inner reveal-on-scroll">
+        <span class="contact-pill">
+          <i class="fa-solid fa-paper-plane"></i> ATENDIMENTO INSTITUCIONAL • FALE CONOSCO
+        </span>
+        <h1>Entre em Contato com a Atalaia em Missões</h1>
+        <p>
+          Tire dúvidas, envie mensagens para a secretaria ou fale diretamente pelo WhatsApp com a equipe da <strong>Atalaia em Missões</strong>.
+        </p>
+
+        <div class="hero-quick-actions">
+          <a
+            href="https://wa.me/5531975694706?text=Ol%C3%A1%21%20Gostaria%20de%20falar%20com%20a%20Atalaia%20em%20Miss%C3%B5es."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hero-wa-btn"
+          >
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp: (31) 97569-4706
+          </a>
+          <a href="#formulario-contato" class="hero-secondary-btn">
+            <i class="fa-regular fa-envelope"></i> Preencher Formulário
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Principal: Presidenta em PNG + Endereço + Formulário -->
+    <section class="contact-main-section">
+      <div class="container contact-layout">
+
+        <!-- Coluna Esquerda: Imagem da Presidenta em PNG + Endereço da Instituição -->
+        <aside class="contact-sidebar">
+
+          <!-- Espaço para Imagem da Presidenta em PNG -->
+          <div class="president-card anim-card reveal-on-scroll">
+            <div class="president-badge-row">
+              <span class="president-tag"><i class="fa-solid fa-award"></i> PRESIDÊNCIA</span>
+              <span class="format-mini-badge">Edilene dos Santos</span>
+            </div>
+
+            <div class="president-photo-frame">
+              <img
+                src="edilene.png"
+                alt="Presidenta da Atalaia em Missões"
+                class="president-photo-img js-president-img"
+              />
+              <div class="president-photo-placeholder js-president-placeholder" aria-hidden="true">
+                <i class="fa-regular fa-user"></i>
+                <span>Imagem da Presidenta</span>
+                <small>Salve como <code>presidenta-atalaia.png</code></small>
+              </div>
+              <div class="president-photo-shine" aria-hidden="true"></div>
+            </div>
+
+            <div class="president-info">
+              <h2>Presidência • Atalaia em Missões</h2>
+              <p>
+                Liderança dedicada ao cuidado das equipes, à transparência da obra e ao avanço das missões no Brasil.
+              </p>
+            </div>
+          </div>
+
+          <!-- Cartão de Endereço e Telefone WhatsApp da Instituição -->
+          <div class="address-card anim-card reveal-on-scroll">
+            <span class="section-mini-kicker"><i class="fa-solid fa-location-dot"></i> ENDEREÇO DA INSTITUIÇÃO</span>
+            <h3>Onde Estamos</h3>
+
+            <div class="address-block">
+              <div class="address-icon-box">
+                <i class="fa-solid fa-map-location-dot"></i>
+              </div>
+              <div>
+                <strong>Endereço Oficial</strong>
+                <p>
+                  Rua Nossa Senhora de Fátima, Belo Horizonte, CEP: 30230-000 • Minas Gerais, Brasil.
+                </p>
+              </div>
+            </div>
+
+            <ul class="institutional-meta-list">
+              <li>
+                <i class="fa-solid fa-building-columns"></i>
+                <span><strong>CNPJ:</strong> 36.617.964/0001-20</span>
+              </li>
+              <li>
+                <i class="fa-solid fa-envelope"></i>
+                <span><strong>E-mail:</strong> secretariaatalaiaemmissoes@gmail.com</span>
+              </li>
+              <li>
+                <i class="fa-brands fa-whatsapp"></i>
+                <span><strong>Telefone / WhatsApp:</strong> (31) 97569-4706</span>
+              </li>
+            </ul>
+
+            <a
+              href="https://wa.me/5531975694706?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20Atalaia%20em%20Miss%C3%B5es%20(CNPJ%2036.617.964%2F0001-20)."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="card-whatsapp-btn"
+            >
+              <i class="fa-brands fa-whatsapp"></i> Chamar no WhatsApp (31) 97569-4706
+              <span class="btn-shine-sweep" aria-hidden="true"></span>
+            </a>
+          </div>
+
+        </aside>
+
+        <!-- Coluna Direita: Formulário de Contato -->
+        <div class="contact-form-panel anim-card reveal-on-scroll" id="formulario-contato">
+          <div class="form-panel-header">
+            <span class="section-mini-kicker"><i class="fa-solid fa-message"></i> MENSAGEM DIRETA</span>
+            <h2>Formulário de Contato</h2>
+            <p>
+              Preencha seu <strong>nome completo</strong>, <strong>título</strong>, <strong>telefone</strong> e o <strong>assunto</strong> para falar com nossa equipe.
+            </p>
+          </div>
+
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="field-group">
+              <label for="contactName">Nome completo *</label>
+              <div class="input-icon-wrap">
+                <i class="fa-regular fa-user"></i>
+                <input
+                  type="text"
+                  id="contactName"
+                  name="Nome completo"
+                  placeholder="Digite seu nome completo"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field-group">
+                <label for="contactTitle">Título *</label>
+                <div class="input-icon-wrap">
+                  <i class="fa-solid fa-heading"></i>
+                  <input
+                    type="text"
+                    id="contactTitle"
+                    name="Título"
+                    placeholder="Ex.: Dúvida sobre missões ou doações"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="contactPhone">Telefone *</label>
+                <div class="input-icon-wrap">
+                  <i class="fa-solid fa-phone"></i>
+                  <input
+                    type="tel"
+                    id="contactPhone"
+                    name="Telefone"
+                    placeholder="(31) 97569-4706"
+                    required
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label for="contactSubject">Assunto *</label>
+              <div class="textarea-icon-wrap">
+                <i class="fa-regular fa-comment-dots"></i>
+                <textarea
+                  id="contactSubject"
+                  name="Assunto"
+                  rows="6"
+                  placeholder="Escreva aqui o assunto da sua mensagem em detalhes..."
+                  required
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="form-feedback" id="contactFeedback" aria-live="polite"></div>
+
+            <div class="form-actions-row">
+              <button type="submit" class="btn-submit-contact" id="submitContactBtn">
+                <span class="btn-submit-content">
+                  <i class="fa-solid fa-paper-plane"></i>
+                  <span id="submitContactLabel">Enviar Mensagem</span>
+                </span>
+                <span class="btn-shine-sweep" aria-hidden="true"></span>
+              </button>
+
+              <a
+                href="https://wa.me/5531975694706?text=Ol%C3%A1%21%20Vim%20pela%20p%C3%A1gina%20de%20contato%20da%20Atalaia%20em%20Miss%C3%B5es."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-form-whatsapp"
+              >
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp (31) 97569-4706
+              </a>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="site-footer" id="contato">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+          <span class="brand-logo-frame">
+            <img
+              src="#"
+              alt="Logo Atalaia em Missões"
+              class="brand-logo-img js-brand-logo-img"
+            />
+          </span>
+          <span class="brand-text">
+            <span class="brand-title">ATALAIA</span>
+            <span class="brand-subtitle">EM MISSÕES</span>
+          </span>
+        </a>
+        <p>
+          Instituição comprometida com missões, cuidado humano e transparência.
+          <br />ENDEREÇO: <strong>Rua Nossa Senhora de Fátima, Belo Horizonte, CEP: 30230-000</strong> • Minas Gerais, Brasil.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <a href="Index.html">Início</a>
+        <a href="doacoes.html">Doar</a>
+        <a href="midia.html">Galeria</a>
+        <a href="missoes.html">Sobre</a>
+        <a href="contato.html">Contato</a>
+        <a href="missoes.html">Missões</a>
+        <a href="biblia.html">Bíblia</a>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Atendimento</h4>
+        <p><i class="fa-solid fa-building-columns"></i>Casa Internacional de Missoes</p>
+        <p><i class="fa-solid fa-location-dot"></i>  Belo horizonte — MG</p>
+        <p><i class="fa-solid fa-envelope"></i> secretariaatalaiaemmissoes@gmail.com</p>
+        <a
+          href="https://wa.me/5531975694706?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20Atalaia%20em%20Miss%C3%B5es%20(CNPJ%2036.617.964%2F0001-20)."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-wa-link"
+        >
+          <i class="fa-brands fa-whatsapp"></i> Falar no WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© <span id="currentYear">2026</span> Atalaia em Missões. Todos os direitos reservados.</span>
+        <span>Instituição sem fins lucrativos.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante de Subir ao Topo -->
+  <button type="button" class="floating-top-btn" id="scrollTopBtn" aria-label="Subir ao topo" title="Subir ao topo">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- Botão Flutuante de WhatsApp: (31) 97569-4706 -->
+  <a
+    href="https://wa.me/5531975694706?text=Ol%C3%A1%21%20Gostaria%20de%20falar%20com%20a%20Atalaia%20em%20Miss%C3%B5es."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-whatsapp-btn"
+    aria-label="Falar pelo WhatsApp (31) 97569-4706"
+    title="WhatsApp: (31) 97569-4706"
+  >
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script>
+    const TARGET_EMAIL = "secretariaatalaiaemmissoes@gmail.com";
+
+    // Animações de revelação e entrada escalonada ao rolar
+    const revealEls = document.querySelectorAll(".reveal-on-scroll");
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry, index) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            if (entry.target.classList.contains("anim-card")) {
+              setTimeout(() => {
+                entry.target.classList.add("card-entered");
+              }, index * 90);
+            }
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+    revealEls.forEach((el) => revealObserver.observe(el));
+
+    // Envio do formulário de contato
+    const contactForm = document.getElementById("contactForm");
+    const submitContactBtn = document.getElementById("submitContactBtn");
+    const submitContactLabel = document.getElementById("submitContactLabel");
+    const contactFeedback = document.getElementById("contactFeedback");
+
+    function showContactFeedback(type, html) {
+      contactFeedback.className = `form-feedback show ${type}`;
+      contactFeedback.innerHTML = html;
+    }
+
+    contactForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const fullName = document.getElementById("contactName").value.trim();
+      const title = document.getElementById("contactTitle").value.trim();
+      const phone = document.getElementById("contactPhone").value.trim();
+      const subjectText = document.getElementById("contactSubject").value.trim();
+
+      if (!fullName || !title || !phone || !subjectText) {
+        showContactFeedback(
+          "error",
+          '<i class="fa-solid fa-circle-exclamation"></i> Preencha nome completo, título, telefone e assunto para enviar.'
+        );
+        return;
+      }
+
+      const payload = {
+        _subject: `Contato Site — ${title} (${fullName})`,
+        _template: "table",
+        "Nome completo": fullName,
+        "Título": title,
+        "Telefone": phone,
+        "Assunto": subjectText
+      };
+
+      submitContactBtn.disabled = true;
+      const originalText = submitContactLabel.textContent;
+      submitContactLabel.textContent = "Enviando...";
+      contactFeedback.className = "form-feedback";
+      contactFeedback.innerHTML = "";
+
+      try {
+        const response = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(TARGET_EMAIL)}`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Accept": "application/json"
+          },
+          body: JSON.stringify(payload)
+        });
+
+        const data = await response.json().catch(() => ({}));
+
+        if (response.ok && (data.success === "true" || data.success === true || !data.message?.toLowerCase().includes("error"))) {
+          showContactFeedback(
+            "success",
+            `<i class="fa-solid fa-circle-check"></i> Mensagem enviada com sucesso para <strong>${TARGET_EMAIL}</strong>! Em breve entraremos em contato.`
+          );
+          contactForm.reset();
+        } else {
+          throw new Error(data.message || "Falha no envio");
+        }
+      } catch (_) {
+        const bodyLines = [
+          "CONTATO — ATALAIA EM MISSÕES",
+          `Nome completo: ${fullName}`,
+          `Título: ${title}`,
+          `Telefone: ${phone}`,
+          "",
+          "Assunto:",
+          subjectText
+        ].join("\n");
+
+        const mailtoUrl = `mailto:${TARGET_EMAIL}?subject=${encodeURIComponent(`Contato: ${title} — ${fullName}`)}&body=${encodeURIComponent(bodyLines)}`;
+
+        showContactFeedback(
+          "info",
+          `<i class="fa-solid fa-envelope-open-text"></i> Caso o envio automático não tenha sido concluído, clique para enviar por e-mail para <strong>${TARGET_EMAIL}</strong>: <a href="${mailtoUrl}" class="feedback-mailto-link">Abrir E-mail</a>`
+        );
+      } finally {
+        submitContactBtn.disabled = false;
+        submitContactLabel.textContent = originalText;
+      }
+    });
+
+    // Progresso ao rolar + botão subir ao topo
+    const progressBar = document.getElementById("scrollProgressBar");
+    const scrollTopBtn = document.getElementById("scrollTopBtn");
+
+    window.addEventListener("scroll", () => {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
+      progressBar.style.width = `${pct}%`;
+
+      if (window.scrollY > 260) {
+        scrollTopBtn.classList.add("visible");
+      } else {
+        scrollTopBtn.classList.remove("visible");
+      }
+    });
+
+    scrollTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    // Menu mobile e gaveta de próximas missões
+    const mobileMenuToggle = document.getElementById("mobileMenuToggle");
+    const navLinks = document.getElementById("navLinks");
+    mobileMenuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("open");
+    });
+
+    const toggleAgendaBtn = document.getElementById("toggleAgendaBtn");
+    const upcomingMissionsDrawer = document.getElementById("upcomingMissionsDrawer");
+    toggleAgendaBtn.addEventListener("click", () => {
+      const isOpen = upcomingMissionsDrawer.classList.toggle("open");
+      toggleAgendaBtn.classList.toggle("open", isOpen);
+      toggleAgendaBtn.setAttribute("aria-expanded", String(isOpen));
+      upcomingMissionsDrawer.setAttribute("aria-hidden", String(!isOpen));
+    });
+
+    // Logo PNG com fallback automático em SVG
+    document.querySelectorAll(".js-brand-logo-img").forEach((img) => {
+      const fallback = img.parentElement?.querySelector(".brand-logo-fallback");
+      const showPng = () => {
+        img.style.display = "block";
+        if (fallback) fallback.style.display = "none";
+      };
+      const showFallback = () => {
+        img.style.display = "none";
+        if (fallback) fallback.style.display = "block";
+      };
+      if (img.complete && img.naturalWidth > 0) showPng();
+      else showFallback();
+      img.addEventListener("load", showPng);
+      img.addEventListener("error", showFallback);
+    });
+
+    // Controle da imagem PNG da presidenta com placeholder discreto se não existir ainda
+    const presidentImg = document.querySelector(".js-president-img");
+    const presidentPlaceholder = document.querySelector(".js-president-placeholder");
+    if (presidentImg && presidentPlaceholder) {
+      const showPresidentImg = () => {
+        presidentImg.style.display = "block";
+        presidentPlaceholder.style.display = "none";
+      };
+      const showPresidentPlaceholder = () => {
+        presidentImg.style.display = "none";
+        presidentPlaceholder.style.display = "flex";
+      };
+      if (presidentImg.complete && presidentImg.naturalWidth > 0) showPresidentImg();
+      else showPresidentPlaceholder();
+      presidentImg.addEventListener("load", showPresidentImg);
+      presidentImg.addEventListener("error", showPresidentPlaceholder);
+    }
+  </script>
+</body>
+</html>

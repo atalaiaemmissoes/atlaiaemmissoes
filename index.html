@@ -1,0 +1,1264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Atalaia em Missões - CNPJ 36.617.964/0001-20. Transformando vidas com transparência, compaixão e impacto real." />
+  <title>Atalaia em Missões</title>
+
+  <!-- Favicon em PNG (adicione ?v=2 e vá mudando o número quando atualizar a imagem) -->
+  <link id="dynamic-favicon" rel="icon" type="image/png" sizes="32x32" href="ATALAIA2.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="ATALAIA2.png" />
+  <link rel="apple-touch-icon" href="ATALAIA2.png" />
+  <link rel="shortcut icon" href="ATALAIA2.png" />
+
+  <!-- Fontes e Ícones -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Oswald:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- Folha de estilo externa -->
+  <link rel="stylesheet" href="Styles.css" />
+</head>
+<body id="topo">
+
+  <!-- Barra Superior Institucional -->
+  <div class="top-utility-bar">
+    <div class="container top-utility-inner">
+      <div class="top-utility-left">
+        <span class="badge-live">JESUS TE AMA!</span>
+        <span class="cnpj-text">Missão: <strong>Nosso foco é pregar o evangelho de Jesus.</strong></span>
+      </div>
+      <div class="top-utility-right">
+        <a href="sobre.html">Transparência</a>
+        <span>•</span>
+        <a href="#como-ajudar">Como Ajudar</a>
+        <span>•</span>
+        <a href="contato.html">Contato</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navegação Principal -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="Index.html" class="brand-logo" aria-label="Atalaia em Missões - Início">
+        <img
+          src="ATALAIA1.png"
+          alt="Logo Atalaia em Missões"
+          class="brand-logo-img"
+        />
+        <span class="brand-text">
+          <span class="brand-title">ATALAIA</span>
+          <span class="brand-subtitle">EM MISSÕES</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="Index.html" class="active" aria-current="page">Início</a>
+        <a href="doacoes.html">Doar</a>
+        <a href="imagens.html">Galeria</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contato</a>
+        <a href="Missoes.html">Missões</a>
+        <a href="Bíblia.html">|Bíblia</a>
+      </nav>
+
+      <!-- Barra de Busca Animada na Nav -->
+      <div class="nav-search-wrap" id="navSearchWrap">
+        <form class="nav-search-form" id="navSearchForm" role="search" aria-label="Buscar no banco de imagens">
+          <button type="button" class="nav-search-trigger" id="navSearchTrigger" aria-label="Expandir barra de busca">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+          <input
+            type="search"
+            id="navSearchInput"
+            class="nav-search-input"
+            placeholder="O que você procura?"
+            autocomplete="off"
+          />
+          <button type="button" class="nav-search-clear" id="navSearchClear" aria-label="Limpar busca">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </form>
+      </div>
+
+      <!-- Redes Sociais na Nav -->
+      <div class="nav-socials" aria-label="Redes sociais">
+        <a href="https://www.instagram.com/atalaiaemmissoes/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://www.facebook.com/atalaiaemmissao" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="doacoes.html" class="btn-nav-donate">
+          <i class="fa-solid fa-heart"></i> DOE AGORA
+        </a>
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Abrir menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Barra de Agenda da Próxima Missão (Logo Abaixo da Nav) -->
+  <section class="mission-ticker-bar" aria-label="Agenda da próxima missão">
+    <div class="container mission-ticker-inner">
+      <div class="mission-emblems">
+        <div class="emblem-circle emblem-blue" title="Campo Missionário MG">
+          <i class="fa-solid fa-location-dot"></i>
+        </div>
+      </div>
+
+      <div class="mission-schedule-info">
+        <div class="mission-meta-line">
+          <span>MISSÃO BAHIA 2027</span>
+          <span class="meta-pipe">|</span>
+          <span>De 14 de Janeiro</span>
+          <span class="meta-pipe">|</span>
+          <span>Até 25 de Janeiro</span>
+        </div>
+        <div class="mission-location-line">
+          SALVADOR • ANDORINHA
+        </div>
+      </div>
+
+      <a href="Voluntários.html" class="btn-mission-action">
+        PARTICIPAR
+      </a>
+
+      <button
+        type="button"
+        class="btn-next-missions"
+        id="toggleAgendaBtn"
+        aria-expanded="false"
+        aria-controls="upcomingMissionsDrawer"
+      >
+        <span class="next-missions-label">
+          PRÓXIMAS<br />MISSÕES
+        </span>
+        <span class="next-missions-circle">
+          <i class="fa-solid fa-chevron-down"></i>
+        </span>
+      </button>
+    </div>
+
+    <!-- Gaveta Expansível com a Agenda de Próximas Missões -->
+    <div class="upcoming-missions-drawer" id="upcomingMissionsDrawer" aria-hidden="true">
+      <div class="container upcoming-missions-grid">
+        <div class="agenda-item">
+          <span class="agenda-date">PRÓXIMA MISSÃO</span>
+          <strong>SEM PREVISÃO</strong>
+          <small>SEM PREVISÃO</small>
+        </div>
+        <div class="agenda-item">
+          <span class="agenda-date">PRÓXIMA MISSÃO</span>
+          <strong>SEM PREVISÃO</strong>
+          <small>SEM PREVISÃO</small>
+        </div>
+        <div class="agenda-item">
+          <span class="agenda-date">PRÓXIMA MISSÃO</span>
+          <strong>SEM PREVISÃO</strong>
+          <small>SEM PREVISÃO</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       CARROSSEL DE IMAGENS PNG (4 OPÇÕES RESPONSIVAS NO MOBILE)
+       Substitua banner1.png, banner2.png, banner3.png e banner4.png pelos seus arquivos
+       ===================================================================== -->
+  <section class="image-carousel-section" id="imagens-slider" aria-label="Carrossel de imagens da Atalaia em Missões">
+    <div class="image-carousel-wrapper">
+
+      <!-- Slide 1 -->
+      <div class="carousel-slide active" data-index="0">
+        <img
+          src="Capa 1.png"
+          alt="Ação Missionária Atalaia em Missões"
+          class="carousel-img"
+        />
+        <div class="carousel-slide-content">
+          <div class="container">
+          
+            <h1></h1>
+            <p></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-slide" data-index="1">
+        <img
+          src="CAPA 5.png"
+          alt="Cuidado e Impacto Social"
+          class="carousel-img"
+        />
+        <div class="carousel-slide-content">
+          <div class="container">
+          
+            <h1></h1>
+            <p></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-slide" data-index="2">
+        <img
+          src="Capa 2.png"
+          alt="Rede de Apoio Atalaia em Missões"
+          class="carousel-img"
+        />
+        <div class="carousel-slide-content">
+          <div class="container">
+          
+            <h1></h1>
+            <p></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 4 -->
+      <div class="carousel-slide" data-index="3">
+        <img
+          src="Capa 3.png"
+          alt=""
+          class="carousel-img"
+        />
+        <div class="carousel-slide-content">
+          <div class="">
+          
+            <h1></h1>
+            <p></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 5 -->
+      <div class="carousel-slide" data-index="4">
+        <img
+          src="capa 4.png"
+          alt=""
+          class="carousel-img"
+        />
+        <div class="carousel-slide-content">
+          <div class="">
+          
+            <h1></h1>
+            <p></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Controles do Carrossel de Imagens -->
+      <button type="button" class="slider-arrow prev" id="prevCarouselBtn" aria-label="Imagem anterior">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <button type="button" class="slider-arrow next" id="nextCarouselBtn" aria-label="Próxima imagem">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+
+      <div class="slider-dots" id="carouselDots">
+        <button type="button" class="dot active" data-slide="0" aria-label="Ir para imagem 1"></button>
+        <button type="button" class="dot" data-slide="1" aria-label="Ir para imagem 2"></button>
+        <button type="button" class="dot" data-slide="2" aria-label="Ir para imagem 3"></button>
+        <button type="button" class="dot" data-slide="3" aria-label="Ir para imagem 4"></button>
+        <button type="button" class="dot" data-slide="3" aria-label="Ir para imagem 4"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       BARRA AZUL COM PALAVRAS PASSANDO NA HORIZONTAL
+       ===================================================================== -->
+  <div class="blue-marquee-bar" id="como-ajudar" aria-label="Valores e palavras da Atalaia em Missões">
+    <div class="marquee-track">
+      <!-- Bloco 1 -->
+      <div class="marquee-group">
+        <span>MISSÃO</span><i class="fa-solid fa-star-of-life marquee-sep"></i>
+        <span>EVANGELHO</span><i class="fa-solid fa-star-of-life marquee-sep"></i>
+        <span>JESUS</span><i class="fa-solid fa-star-of-life marquee-sep"></i>
+        <span>PALAVRA</span><i class="fa-solid fa-star-of-life marquee-sep"></i>
+        <span>DEUS</span><i class="fa-solid fa-star-of-life marquee-sep"></i>
+        <span>VITÓRIA</span><i class="fa-solid fa-star-of-life marquee-sep"></i>
+        <span>AMOR</span><i class="fa-solid fa-star-of-life marquee-sep"></i>
+        <span>LIDERANÇA</span><i class="fa-solid fa-star-of-life marquee-sep"></i>
+        <span>ESTUDO</span><i class="fa-solid fa-star-of-life marquee-sep"></i>
+      </div>
+      <!-- Bloco 2 (Duplicado para loop contínuo sem cortes) -->
+      <div class="marquee-group" aria-hidden="true">
+        <span>MISSÃO</span><i class="fa-solid fa-star-of-life marquee-sep"></i>
+        <span>EVANGELHO</span><i class="fa-solid fa-star-of-life marquee-sep"></i>
+        <span>JESUS</span><i class="fa-solid fa-star-of-life marquee-sep"></i>
+        <span>PALAVRA</span><i class="fa-solid fa-star-of-life marquee-sep"></i>
+        <span>DEUS</span><i class="fa-solid fa-star-of-life marquee-sep"></i>
+        <span>VITÓRIA</span><i class="fa-solid fa-star-of-life marquee-sep"></i>
+        <span>AMOR</span><i class="fa-solid fa-star-of-life marquee-sep"></i>
+        <span>LIDERANÇA</span><i class="fa-solid fa-star-of-life marquee-sep"></i>
+        <span>ESTUDO</span><i class="fa-solid fa-star-of-life marquee-sep"></i>
+      </div>
+    </div>
+  </div>
+
+  <!-- Seção Principal com Slide de Fundo e Card de Doação -->
+  <section class="donation-hero-section" id="doacao-section">
+    <div class="hero-bg-slideshow" aria-hidden="true">
+      <div class="hero-bg-slide active" style="background-image: url('https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/897671771_1592764889557641_1261440474013379626_n.avif?stp=dst-jpg_tt6&cstp=mx1440x810&ctp=s1440x810&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=gh2d8jqtL8AQ7kNvwFizp9c&_nc_oc=Adry2TmjyAfx7O6xZ32EoUOKZeOwkg4Tv1DJTVWljpz4wz_PBWuEh26GQt1q6VOrD2I&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&_nc_gid=ghQZEMBrIJyrLx5RuJq7-g&_nc_ss=7b3a8&oh=00_AQVxPTn0IydPnWbBjQVkzIa57Wp4Mh0dUeC6ZSGhTRX2dA&oe=6B1509AE');"></div>
+      <div class="hero-bg-slide" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOw9em24vgmIfeG426-3slHM7P1JhZETHsfuN2Kjh2qMfYaqpKqTNt9TBO&s=10');"></div>
+      <div class="hero-bg-slide" style="background-image: url('https://scontent-gru2-2.xx.fbcdn.net/v/t39.30808-6/897775200_1592763262891137_959490535645386622_n.avif?stp=dst-jpg_tt6&cstp=mx1439x786&ctp=s1439x786&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5useJVk9ZwsQ7kNvwHa9C3B&_nc_oc=Adq1Zyloj68Zq0TVby72HBHC0YmYTZDmahQernSbJ9DftpTCKZ5VmMgXj0dVRpLbgGE&_nc_zt=23&_nc_ht=scontent-gru2-2.xx&_nc_gid=iUUD_BgDPj7ZlTqphacn9A&_nc_ss=7b3a8&oh=00_AQU9jF05XrGXgIaeRMvEAee2kP0Q9wAoPRD-ALKDLcpe5Q&oe=6B15090F');"></div>
+      <div class="hero-bg-scrim"></div>
+    </div>
+
+    <div class="container donation-grid">
+      <div class="donation-copy reveal-on-scroll">
+        <span class="kicker-badge">CONSTRUINDO ESPERANÇA</span>
+        <h2>
+          Leve <span class="highlight-blue">esperança</span><br />
+          a quem<br />
+          precisa.
+        </h2>
+        <p>
+          Juntos, podemos criar oportunidades, apoiar famílias e gerar transformação contínua
+          por meio da <strong>Atalaia em Missões</strong>.
+        </p>
+
+        <div class="hero-highlights">
+          <div class="highlight-item">
+            <i class="fa-solid fa-shield-halved"></i>
+            <div>
+              <strong>Instituição Regularizada</strong>
+              <span>CNPJ 36.617.964/0001-20</span>
+            </div>
+          </div>
+          <div class="highlight-item">
+            <i class="fa-solid fa-hand-holding-heart"></i>
+            <div>
+              <strong>Impacto Direto</strong>
+              <span>Apoio contínuo às frentes missionárias</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-slide-indicators" id="bgSlideIndicators">
+          <button class="bg-dot active" data-bg="0" aria-label="Slide de fundo 1"></button>
+          <button class="bg-dot" data-bg="1" aria-label="Slide de fundo 2"></button>
+          <button class="bg-dot" data-bg="2" aria-label="Slide de fundo 3"></button>
+        </div>
+      </div>
+
+      <div class="donation-card-wrapper reveal-on-scroll">
+        <div class="donation-card">
+          <div class="donation-freq-tabs" role="tablist">
+            <button type="button" class="freq-tab" id="tabUnica" data-freq="DOAÇÃO ÚNICA">DOAÇÃO ÚNICA</button>
+            <button type="button" class="freq-tab active" id="tabMensal" data-freq="DOAÇÃO MENSAL">DOAÇÃO MENSAL</button>
+          </div>
+
+          <div class="donation-card-body">
+            <p class="script-note">Doe mensalmente e mantenha o impacto ativo o ano todo</p>
+            <h3>Sua doação transforma vidas</h3>
+            <p class="card-subtext">Escolha o valor e contribua com a Atalaia em Missões.</p>
+
+            <div class="amount-grid" id="amountGrid">
+              <button type="button" class="amount-btn" data-amount="50">R$50</button>
+              <button type="button" class="amount-btn active" data-amount="100">R$100</button>
+              <button type="button" class="amount-btn" data-amount="150">R$150</button>
+              <button type="button" class="amount-btn" data-amount="custom">Outro valor</button>
+            </div>
+
+            <div class="custom-amount-box" id="customAmountBox">
+              <label for="customAmountInput">Digite o valor em R$:</label>
+              <input type="number" id="customAmountInput" min="10" step="5" placeholder="Ex.: 75" />
+            </div>
+
+            <div class="pix-quick-box">
+              <span>Chave PIX | CNPJ</span>
+              <div class="pix-copy-row">
+                <code id="cnpjCopyCode">36.617.964/0001-20</code>
+                <button type="button" id="copyCnpjBtn" class="btn-copy-cnpj" title="Copiar CNPJ">
+                  <i class="fa-regular fa-copy"></i> <span>Copiar</span>
+                </button>
+              </div>
+            </div>
+
+            <button type="button" class="btn-submit-donation" id="openDonationModalBtn">
+              QUERO TRANSFORMAR VIDAS <i class="fa-solid fa-heart"></i>
+            </button>
+
+            <div class="security-note">
+              <i class="fa-solid fa-lock"></i> Contribuição segura • Atalaia em Missões
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Sobre + Vídeo -->
+  <section class="secao-sobre">
+    <div class="container-sobre">
+      <div class="coluna-video">
+        <div class="borda-animada-azul">
+          <div class="video-wrapper" id="videoWrapper">
+            <video id="videoSobre" src="Atalaia no sbt.mp4" poster="DD.png" preload="metadata" playsinline></video>
+
+            <div class="controles-video">
+              <div class="barra-progresso-container" id="barraProgressoContainer" aria-label="Linha do tempo do vídeo">
+                <div class="barra-progresso-fundo">
+                  <div class="barra-progresso-preenchida" id="barraProgressoPreenchida"></div>
+                </div>
+                <input type="range" id="seekBar" class="seek-bar" min="0" max="100" step="0.1" value="0" aria-label="Escolher momento do vídeo">
+              </div>
+
+              <div class="linha-botoes">
+                <div class="grupo-esquerda">
+                  <button type="button" id="btnPlay" class="btn-controle" aria-label="Reproduzir ou Pausar">
+                    <svg id="iconePlay" viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                      <path d="M8 5v14l11-7z"/>
+                    </svg>
+                    <svg id="iconePause" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" style="display: none;">
+                      <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+                    </svg>
+                  </button>
+
+                  <div class="grupo-volume">
+                    <button type="button" id="btnMute" class="btn-controle" aria-label="Ativar ou Desativar Som">
+                      <svg id="iconeSom" viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                        <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+                      </svg>
+                      <svg id="iconeMudo" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" style="display: none;">
+                        <path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/>
+                      </svg>
+                    </button>
+                    <input type="range" id="controleVolume" min="0" max="1" step="0.05" value="1" aria-label="Controle de Volume">
+                  </div>
+
+                  <div class="tempo-video">
+                    <span id="tempoAtual">00:00</span> / <span id="tempoTotal">00:00</span>
+                  </div>
+                </div>
+
+                <div class="grupo-direita">
+                  <button type="button" id="btnFullscreen" class="btn-controle" aria-label="Tela Cheia">
+                    <svg id="iconeExpandir" viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                      <path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/>
+                    </svg>
+                    <svg id="iconeSairTelaCheia" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" style="display: none;">
+                      <path d="M5 16h3v3h2v-5H5v2zm3-8H5v2h5V5H8v3zm6 11h2v-3h3v-2h-5v5zm2-11V5h-2v5h5V8h-3z"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="coluna-texto">
+        <span class="subtitulo-sobre">Sobre Nós</span>
+        <h2 class="titulo-sobre">Transformando ideias em resultados reais</h2>
+        <p class="descricao-sobre">
+          Somos apaixonados por entregar excelência em cada detalhe. Nossa jornada começou com o propósito de simplificar processos e criar soluções que realmente fazem a diferença no dia a dia dos nossos clientes.
+        </p>
+        <p class="descricao-sobre">
+          Com uma equipe dedicada e foco total em inovação, combinamos experiência e tecnologia para superar expectativas. Assista ao vídeo ao lado e conheça mais sobre a nossa história e cultura.
+        </p>
+        <a href="contato.html" class="btn-saiba-mais">Fale Conosco</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Banco de Imagens -->
+  <section class="media-bank-section" id="banco-imagens" aria-label="Banco de imagens da Atalaia em Missões">
+    <div class="media-bank-board" id="mosaicGrid">
+      <article class="bank-cell cell-row1-c1" data-title="MISSÃO" data-caption="Caravana e ações missionárias em campo.">
+        <img src="foto1.jpg" alt="Missão em campo" />
+        <span class="bank-headline headline-bottom-left">ATALAIA</span>
+      </article>
+
+      <div class="bank-stack stack-row1-c2">
+        <article class="bank-cell cell-half" data-title="ORIGENS" data-caption="Histórias que inspiram nossa caminhada.">
+          <img src="foto2.jpg" alt="Origens" />
+          <span class="bank-headline headline-bottom-center">AJUDA</span>
+        </article>
+        <article class="bank-cell cell-half" data-title="ORIGENS" data-caption="Raízes e memórias das comunidades.">
+          <img src="foto3.jpg" alt="Origens comunitárias" />
+          <span class="bank-headline headline-bottom-center">MISSÃO NO SERTÃO</span>
+        </article>
+      </div>
+
+      <article class="bank-cell cell-row1-c3" data-title="PARTILHA" data-caption="Encontros de acolhimento e mesa compartilhada.">
+        <img src="foto4.jpg" alt="Partilha" />
+        <span class="bank-headline headline-mid-left">DOAÇÕES</span>
+      </article>
+
+      <div class="bank-stack stack-row1-c4">
+        <article class="bank-cell cell-half" data-title="FRENTES" data-caption="Equipes e apoio logístico nas frentes.">
+          <img src="foto5.jpg" alt="Frentes" />
+          <span class="bank-headline headline-bottom-left">IGREJA</span>
+        </article>
+        <article class="bank-cell cell-half" data-title="ESPERANÇA" data-caption="Depoimentos reais de transformação.">
+          <img src="foto6.jpg" alt="Esperança" />
+          <span class="bank-headline headline-mid-left">ESPERANÇA</span>
+        </article>
+      </div>
+
+      <div class="bank-stack stack-row2-c1">
+        <article class="bank-cell cell-half" data-title="ENCONTRO" data-caption="Aproximação e cuidado com as famílias.">
+          <img src="foto7.jpg" alt="Encontro" />
+          <span class="bank-headline headline-bottom-left">NORDESTE</span>
+        </article>
+        <article class="bank-cell cell-half" data-title="ROTA" data-caption="Caminhos percorridos pela equipe.">
+          <img src="foto8.jpg" alt="Rota" />
+          <span class="bank-headline headline-bottom-left">MISSÃO</span>
+        </article>
+      </div>
+
+      <article class="bank-cell cell-row2-c2" data-title="BASTIDORES" data-caption="Preparação, organização e bastidores da missão.">
+        <img src="foto9.jpg" alt="Bastidores" />
+        <span class="bank-headline headline-mid-right">CRIANÇAS</span>
+      </article>
+
+      <div class="bank-stack stack-row2-c3">
+        <article class="bank-cell cell-half" data-title="VOZES" data-caption="Conversas e relatos em estúdio.">
+          <img src="foto10.jpg" alt="Vozes" />
+          <span class="bank-headline headline-bottom-right">ORAÇÃO</span>
+        </article>
+        <article class="bank-cell cell-half" data-title="CONEXÃO" data-caption="Diálogo e apoio institucional.">
+          <img src="foto11.jpg" alt="Conexão" />
+          <span class="bank-headline headline-bottom-center">LIDERANÇA</span>
+        </article>
+      </div>
+
+      <article class="bank-cell cell-row2-c4" data-title="ATALAIA" data-caption="Entrevista e visão da Atalaia em Missões.">
+        <img src="foto12.jpg" alt="Atalaia em Missões" />
+        <span class="bank-headline headline-bottom-center">ANDORINHA</span>
+      </article>
+    </div>
+
+    <div class="bank-bottom-strip">
+      <div class="container bank-strip-inner">
+        <div class="bank-strip-brand">
+          <span class="strip-pill">ATALAIA EM MISSÕES</span>
+          <strong>MISSÃO BELO HORIZONTE | MISSÃO ANDORINHA | MISSÃO RIO DE JANEIRO</strong>
+        </div>
+        <div class="bank-strip-center">
+          <span>NOSSAS MISSÕES</span>
+          <small>FOTOS E REGISTROS DAS NOSSAS MISSÕES</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Antes do Rodapé: Texto Institucional + Mapa de Minas Gerais -->
+  <section class="minas-section" id="transparencia-mapa">
+    <div class="container minas-grid">
+      <div class="minas-text-col reveal-on-scroll">
+        <span class="kicker-badge dark-badge">ATUAÇÃO E LOCALIZAÇÃO</span>
+        <h2>Compromisso sólido com raízes em <span class="highlight-blue">Minas Gerais</span>.</h2>
+        <p>
+          A <strong>Atalaia em Missões</strong> (CNPJ <strong>36.617.964/0001-20</strong>) atua com visão missionária,
+          ética e proximidade humana, conectando apoiadores e voluntários a projetos que levam
+          acolhimento, educação, suporte social e esperança.
+        </p>
+        <p>
+          A partir de Minas Gerais, nossa atuação irradia cuidado e organização, mantendo registros claros,
+          prestação de contas responsável e canais abertos para quem deseja caminhar junto conosco.
+        </p>
+
+        <div class="minas-info-cards">
+          <div class="info-mini-card">
+            <span class="info-label">RAZÃO SOCIAL / IDENTIFICAÇÃO</span>
+            <strong>Atalaia em Missões</strong>
+          </div>
+          <div class="info-mini-card">
+            <span class="info-label">CNPJ OFICIAL</span>
+            <strong>36.617.964/0001-20</strong>
+          </div>
+          <div class="info-mini-card">
+            <span class="info-label">ESTADO DE REFERÊNCIA</span>
+            <strong>Minas Gerais (MG) — Brasil</strong>
+          </div>
+        </div>
+
+        <a href="doacoes.html" class="btn-outline-blue">
+          Apoiar a Missão Agora <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+      </div>
+
+      <div class="minas-map-col reveal-on-scroll">
+        <div class="map-card">
+          <div class="map-card-header">
+            <div>
+              <span class="map-tag"><i class="fa-solid fa-location-dot"></i> MAPA DE MINAS GERAIS</span>
+              <h3>Localização Institucional — Minas Gerais</h3>
+            </div>
+            <span class="map-status-pill">MG • Brasil</span>
+          </div>
+
+          <div class="mg-map-canvas">
+            <div class="brazil-inset" title="Localização de Minas Gerais no Brasil">
+              <svg viewBox="0 0 120 120" class="brazil-svg" aria-label="Mapa do Brasil com Minas Gerais destacado">
+                <path class="br-outline" d="M44,12 L62,14 L75,24 L92,34 L104,48 L96,65 L84,78 L74,96 L58,108 L46,98 L42,80 L28,68 L16,56 L22,38 L34,24 Z" />
+                <path class="br-mg-highlight" d="M64,62 L78,58 L86,68 L78,80 L64,78 L58,70 Z" />
+              </svg>
+              <span>Minas Gerais no BR</span>
+            </div>
+
+            <svg viewBox="0 0 600 520" class="mg-map-svg" role="img" aria-label="Mapa de Minas Gerais com localização da Atalaia em Missões">
+              <defs>
+                <linearGradient id="mgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#0b192c" />
+                  <stop offset="55%" stop-color="#112d52" />
+                  <stop offset="100%" stop-color="#091322" />
+                </linearGradient>
+                <filter id="glowPin" x="-50%" y="-50%" width="200%" height="200%">
+                  <feGaussianBlur stdDeviation="6" result="coloredBlur" />
+                  <feMerge>
+                    <feMergeNode in="coloredBlur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <g class="map-grid-lines" stroke="#1e3a5f" stroke-width="1" opacity="0.35">
+                <line x1="0" y1="80" x2="600" y2="80" />
+                <line x1="0" y1="160" x2="600" y2="160" />
+                <line x1="0" y1="240" x2="600" y2="240" />
+                <line x1="0" y1="320" x2="600" y2="320" />
+                <line x1="0" y1="400" x2="600" y2="400" />
+                <line x1="120" y1="0" x2="120" y2="520" />
+                <line x1="240" y1="0" x2="240" y2="520" />
+                <line x1="360" y1="0" x2="360" y2="520" />
+                <line x1="480" y1="0" x2="480" y2="520" />
+              </g>
+
+              <path
+                class="mg-state-shape"
+                fill="url(#mgGrad)"
+                stroke="#38bdf8"
+                stroke-width="3"
+                d="M275,52 L330,66 L385,75 L435,105 L475,148 L512,195 L495,245 L462,282 L432,320 L395,355 L352,395 L315,432 L272,458 L235,435 L195,412 L155,392 L118,358 L95,318 L115,275 L152,248 L182,215 L168,172 L198,132 L236,92 Z"
+              />
+
+              <g stroke="#60a5fa" stroke-width="1.3" stroke-dasharray="5 5" opacity="0.5" fill="none">
+                <path d="M182,215 L295,255 L462,282" />
+                <path d="M295,255 L272,458" />
+                <path d="M295,255 L330,66" />
+                <path d="M152,248 L215,335 L155,392" />
+              </g>
+
+              <g class="mg-region-labels" fill="#cbd5e1" font-size="11" font-weight="600" text-anchor="middle">
+                <text x="315" y="145">Norte de Minas</text>
+                <text x="435" y="195">Jequitinhonha / Mucuri</text>
+                <text x="165" y="315">Triângulo Mineiro</text>
+                <text x="210" y="385">Sul de Minas</text>
+                <text x="415" y="340">Zona da Mata</text>
+              </g>
+
+              <g class="map-node" data-region="Norte de Minas" data-desc="Frentes de apoio e articulação regional no norte mineiro." transform="translate(315, 165)">
+                <circle r="6" fill="#38bdf8" />
+                <circle r="12" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.6" />
+              </g>
+
+              <g class="map-node" data-region="Triângulo Mineiro" data-desc="Conexão logística e apoio comunitário no oeste de Minas Gerais." transform="translate(175, 300)">
+                <circle r="6" fill="#38bdf8" />
+                <circle r="12" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.6" />
+              </g>
+
+              <g class="map-node" data-region="Sul de Minas" data-desc="Parcerias locais e mobilização solidária no sul do estado." transform="translate(225, 372)">
+                <circle r="6" fill="#38bdf8" />
+                <circle r="12" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.6" />
+              </g>
+
+              <g class="map-pin-main" id="atalaiaPin" transform="translate(305, 268)" filter="url(#glowPin)">
+                <circle r="22" class="pin-pulse" fill="#2563eb" opacity="0.35" />
+                <path d="M0,-28 C-12,-28 -20,-18 -20,-7 C-20,8 0,24 0,24 C0,24 20,8 20,-7 C20,-18 12,-28 0,-28 Z" fill="#2563eb" stroke="#ffffff" stroke-width="2.5" />
+                <circle cx="0" cy="-8" r="6.5" fill="#ffffff" />
+              </g>
+
+              <g class="map-callout" transform="translate(328, 232)">
+                <rect x="0" y="0" width="215" height="54" rx="10" fill="#070b12" stroke="#38bdf8" stroke-width="1.5" />
+                <text x="14" y="21" fill="#ffffff" font-size="12" font-weight="800">ATALAIA EM MISSÕES</text>
+                <text x="14" y="39" fill="#93c5fd" font-size="10.5" font-weight="600">Minas Gerais • 36.617.964/0001-20</text>
+              </g>
+            </svg>
+
+            <div class="map-selection-bar" id="mapSelectionBar">
+              <i class="fa-solid fa-crosshairs"></i>
+              <span id="mapSelectionText">
+                <strong>Atalaia em Missões (MG):</strong> Núcleo de atuação e referência em Minas Gerais. Clique nos pontos do mapa para explorar.
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="site-footer" id="contato">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand-logo">
+          <div class="brand-text">
+            <span class="brand-title">ATALAIA</span>
+            </div>
+            <span class="brand-subtitle">EM MISSÕES</span>
+          </div>
+        <p>
+          Instituição comprometida com missões, cuidado humano e transparência.
+          <br />ENDEREÇO: <strong>Rua Nossa Senhora de Fátima, Belo Horizonte, CEP: 30230-000</strong> • Minas Gerais, Brasil.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <a href="Index.html">Início</a>
+        <a href="#doacao-section">Doar</a>
+        <a href="imagens.html">Galeria</a>
+        <a href="#transparencia-mapa">Sobre</a>
+        <a href="contato.html">Contato</a>
+        <a href="missoes.html">Missões</a>
+        <a href="Bíblia.html">Bíblia</a>
+      
+      </div>
+
+      <div class="footer-contact">
+        <h4>Atendimento</h4>
+        <p><i class="fa-solid fa-building-columns"></i> Casa Internacional de Missoes</p>
+        <p><i class="fa-solid fa-map-pin"></i> Belo Horizonte — MG</p>
+        <a href="https://wa.me/5531975697406?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20Atalaia%20em%20Miss%C3%B5es%20(CNPJ%2036.617.964%2F0001-20)." target="_blank" rel="noopener noreferrer" class="footer-wa-link">
+          <i class="fa-brands fa-whatsapp"></i> Falar no WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© <span id="currentYear"></span> Atalaia em Missões. Todos os direitos reservados.</span>
+        <span>Instituição sem fins lucrativos.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal de Confirmação de Doação -->
+  <div class="modal-backdrop" id="donationModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Fechar janela">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <span class="modal-badge"><i class="fa-solid fa-heart"></i> ATALAIA EM MISSÕES</span>
+      <h3 id="modalTitle">Confirmar Contribuição</h3>
+      <p class="modal-desc">
+        Você selecionou <strong id="modalFreqLabel">DOAÇÃO MENSAL</strong> no valor de
+        <strong id="modalAmountLabel" class="modal-amount">R$ 100,00</strong>.
+      </p>
+
+      <div class="modal-pix-box">
+        <small>Dados institucionais para transferência / PIX:</small>
+        <div class="modal-pix-line">
+          <span>CNPJ: <strong>36.617.964/0001-20</strong></span>
+          <button type="button" id="modalCopyBtn" class="btn-mini-copy">Copiar CNPJ</button>
+        </div>
+        <small class="modal-hint">Substitua pela chave PIX oficial da Atalaia em Missões quando for publicar.</small>
+      </div>
+
+      <div class="modal-actions">
+        <a id="modalWhatsappConfirm" href="https://wa.me/5531975694706?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20a%20Atalaia%20em%20Miss%C3%B5es%20(CNPJ%2036.617.964%2F0001-20)." target="_blank" rel="noopener noreferrer" class="btn-modal-primary">
+          <i class="fa-brands fa-whatsapp"></i> Enviar Comprovante no WhatsApp
+        </a>
+        <button type="button" class="btn-modal-secondary" id="modalDoneBtn">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Botão Flutuante de Subir ao Topo -->
+  <button type="button" class="floating-top-btn" id="scrollTopBtn" aria-label="Subir ao topo" title="Subir ao topo">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- Botão Flutuante de WhatsApp -->
+  <a
+    href="https://wa.me/5531975694706?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20mais%20sobre%20a%20Atalaia%20em%20Miss%C3%B5es%20(CNPJ%2036.617.964%2F0001-20)."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-whatsapp-btn"
+    aria-label="Falar pelo WhatsApp"
+    title="Falar pelo WhatsApp"
+  >
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script>
+    // Ano atual no rodapé
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+    // Fallback do favicon
+    const faviconLink = document.getElementById('dynamic-favicon');
+    const testFavicon = new Image();
+    testFavicon.onerror = () => {
+      const svgFallback = `
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+          <rect width="64" height="64" rx="14" fill="#070b12"/>
+          <circle cx="32" cy="32" r="20" fill="none" stroke="#2563eb" stroke-width="5"/>
+          <polygon points="32,16 38,32 32,48 26,32" fill="#ffffff"/>
+        </svg>`;
+      faviconLink.href = 'data:image/svg+xml,' + encodeURIComponent(svgFallback.trim());
+    };
+    testFavicon.src = 'ATALAIA2.png';
+
+    // Menu Mobile
+    const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+    const navLinks = document.getElementById('navLinks');
+    mobileMenuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      const icon = mobileMenuToggle.querySelector('i');
+      icon.classList.toggle('fa-bars');
+      icon.classList.toggle('fa-xmark');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        mobileMenuToggle.querySelector('i').classList.add('fa-bars');
+        mobileMenuToggle.querySelector('i').classList.remove('fa-xmark');
+      });
+    });
+
+    // Barra de Agenda Próximas Missões
+    const toggleAgendaBtn = document.getElementById('toggleAgendaBtn');
+    const upcomingMissionsDrawer = document.getElementById('upcomingMissionsDrawer');
+    toggleAgendaBtn.addEventListener('click', () => {
+      const isOpen = upcomingMissionsDrawer.classList.toggle('open');
+      toggleAgendaBtn.classList.toggle('open', isOpen);
+      toggleAgendaBtn.setAttribute('aria-expanded', String(isOpen));
+      upcomingMissionsDrawer.setAttribute('aria-hidden', String(!isOpen));
+    });
+
+    // Barra de Busca Animada na Nav + Filtro no Banco de Imagens
+    const navSearchForm = document.getElementById('navSearchForm');
+    const navSearchTrigger = document.getElementById('navSearchTrigger');
+    const navSearchInput = document.getElementById('navSearchInput');
+    const navSearchClear = document.getElementById('navSearchClear');
+    const bankCells = document.querySelectorAll('#mosaicGrid .bank-cell');
+    const bankStacks = document.querySelectorAll('#mosaicGrid .bank-stack');
+
+    function setSearchExpanded(expanded) {
+      navSearchForm.classList.toggle('expanded', expanded);
+      if (expanded) {
+        setTimeout(() => navSearchInput.focus(), 140);
+      }
+    }
+
+    navSearchTrigger.addEventListener('click', () => {
+      if (!navSearchForm.classList.contains('expanded')) {
+        setSearchExpanded(true);
+      } else if (navSearchInput.value.trim()) {
+        document.getElementById('banco-imagens').scrollIntoView({ behavior: 'smooth' });
+      } else {
+        navSearchInput.focus();
+      }
+    });
+
+    navSearchInput.addEventListener('focus', () => setSearchExpanded(true));
+
+    navSearchInput.addEventListener('blur', () => {
+      if (!navSearchInput.value.trim()) {
+        setTimeout(() => setSearchExpanded(false), 160);
+      }
+    });
+
+    function filterBankCells() {
+      const query = navSearchInput.value.trim().toLowerCase();
+      navSearchClear.classList.toggle('has-text', query.length > 0);
+
+      bankCells.forEach(cell => {
+        const title = (cell.dataset.title || '').toLowerCase();
+        const caption = (cell.dataset.caption || '').toLowerCase();
+        const match = !query || title.includes(query) || caption.includes(query);
+        cell.classList.toggle('dimmed-match', !match);
+      });
+
+      bankStacks.forEach(stack => {
+        const anyMatch = stack.querySelector('.bank-cell:not(.dimmed-match)');
+        stack.classList.toggle('stack-dimmed', !anyMatch);
+      });
+    }
+
+    navSearchInput.addEventListener('input', filterBankCells);
+
+    navSearchClear.addEventListener('click', () => {
+      navSearchInput.value = '';
+      filterBankCells();
+      navSearchInput.focus();
+    });
+
+    navSearchForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      filterBankCells();
+      document.getElementById('banco-imagens').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    // =====================================================================
+    // CARROSSEL DE IMAGENS PNG NO TOPO (4 IMAGENS)
+    // =====================================================================
+    const carouselSlides = document.querySelectorAll('.carousel-slide');
+    const carouselDots = document.querySelectorAll('#carouselDots .dot');
+    const prevCarouselBtn = document.getElementById('prevCarouselBtn');
+    const nextCarouselBtn = document.getElementById('nextCarouselBtn');
+    let currentCarouselIndex = 0;
+    let carouselTimer;
+
+    function showCarouselSlide(index) {
+      currentCarouselIndex = (index + carouselSlides.length) % carouselSlides.length;
+
+      carouselSlides.forEach((slide, idx) => {
+        slide.classList.toggle('active', idx === currentCarouselIndex);
+      });
+
+      carouselDots.forEach((dot, idx) => {
+        dot.classList.toggle('active', idx === currentCarouselIndex);
+      });
+    }
+
+    function startCarouselAutoplay() {
+      clearInterval(carouselTimer);
+      carouselTimer = setInterval(() => {
+        showCarouselSlide(currentCarouselIndex + 1);
+      }, 5000);
+    }
+
+    prevCarouselBtn.addEventListener('click', () => {
+      showCarouselSlide(currentCarouselIndex - 1);
+      startCarouselAutoplay();
+    });
+
+    nextCarouselBtn.addEventListener('click', () => {
+      showCarouselSlide(currentCarouselIndex + 1);
+      startCarouselAutoplay();
+    });
+
+    carouselDots.forEach(dot => {
+      dot.addEventListener('click', () => {
+        showCarouselSlide(Number(dot.dataset.slide));
+        startCarouselAutoplay();
+      });
+    });
+
+    startCarouselAutoplay();
+
+    // Slide de Fundo Atrás das Opções de Doar
+    const bgSlides = document.querySelectorAll('.hero-bg-slide');
+    const bgDots = document.querySelectorAll('#bgSlideIndicators .bg-dot');
+    let currentBgIndex = 0;
+
+    function setBgSlide(index) {
+      currentBgIndex = (index + bgSlides.length) % bgSlides.length;
+      bgSlides.forEach((s, i) => s.classList.toggle('active', i === currentBgIndex));
+      bgDots.forEach((d, i) => d.classList.toggle('active', i === currentBgIndex));
+    }
+
+    bgDots.forEach(dot => {
+      dot.addEventListener('click', () => setBgSlide(Number(dot.dataset.bg)));
+    });
+
+    setInterval(() => {
+      setBgSlide(currentBgIndex + 1);
+    }, 5500);
+
+    // Lógica do Card de Doação
+    const freqTabs = document.querySelectorAll('.freq-tab');
+    const amountBtns = document.querySelectorAll('.amount-btn');
+    const customAmountBox = document.getElementById('customAmountBox');
+    const customAmountInput = document.getElementById('customAmountInput');
+
+    let selectedFreq = 'DOAÇÃO MENSAL';
+    let selectedAmount = 100;
+    let isCustomAmount = false;
+
+    freqTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        freqTabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        selectedFreq = tab.dataset.freq;
+      });
+    });
+
+    amountBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        amountBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        if (btn.dataset.amount === 'custom') {
+          isCustomAmount = true;
+          customAmountBox.classList.add('visible');
+          customAmountInput.focus();
+        } else {
+          isCustomAmount = false;
+          customAmountBox.classList.remove('visible');
+          selectedAmount = Number(btn.dataset.amount);
+        }
+      });
+    });
+
+    customAmountInput.addEventListener('input', () => {
+      const val = Number(customAmountInput.value);
+      if (val > 0) selectedAmount = val;
+    });
+
+    // Copiar CNPJ
+    const cnpjValue = '36.617.964/0001-20';
+    function copyCnpjToClipboard(buttonEl) {
+      navigator.clipboard?.writeText(cnpjValue).catch(() => {});
+      const originalHtml = buttonEl.innerHTML;
+      buttonEl.innerHTML = '<i class="fa-solid fa-check"></i> <span>Copiado!</span>';
+      setTimeout(() => {
+        buttonEl.innerHTML = originalHtml;
+      }, 2000);
+    }
+
+    document.getElementById('copyCnpjBtn').addEventListener('click', function () {
+      copyCnpjToClipboard(this);
+    });
+    document.getElementById('modalCopyBtn').addEventListener('click', function () {
+      copyCnpjToClipboard(this);
+    });
+
+    // Modal de Doação
+    const donationModal = document.getElementById('donationModal');
+    const openDonationModalBtn = document.getElementById('openDonationModalBtn');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    const modalDoneBtn = document.getElementById('modalDoneBtn');
+    const modalFreqLabel = document.getElementById('modalFreqLabel');
+    const modalAmountLabel = document.getElementById('modalAmountLabel');
+    const modalWhatsappConfirm = document.getElementById('modalWhatsappConfirm');
+
+    function formatBRL(value) {
+      return Number(value || 0).toLocaleString('pt-BR', {
+        style: 'currency',
+        currency: 'BRL'
+      });
+    }
+
+    openDonationModalBtn.addEventListener('click', () => {
+      const finalValue = isCustomAmount ? (Number(customAmountInput.value) || 50) : selectedAmount;
+      const formatted = formatBRL(finalValue);
+
+      modalFreqLabel.textContent = selectedFreq;
+      modalAmountLabel.textContent = formatted;
+
+      const waMsg = encodeURIComponent(
+        `Olá! Gostaria de realizar uma ${selectedFreq.toLowerCase()} de ${formatted} para a Atalaia em Missões (CNPJ 36.617.964/0001-20).`
+      );
+      modalWhatsappConfirm.href = `https://wa.me/5531975694706?text=${waMsg}`;
+
+      donationModal.classList.add('open');
+      donationModal.setAttribute('aria-hidden', 'false');
+    });
+
+    function closeDonationModal() {
+      donationModal.classList.remove('open');
+      donationModal.setAttribute('aria-hidden', 'true');
+    }
+
+    closeModalBtn.addEventListener('click', closeDonationModal);
+    modalDoneBtn.addEventListener('click', closeDonationModal);
+    donationModal.addEventListener('click', (e) => {
+      if (e.target === donationModal) closeDonationModal();
+    });
+
+    // Player de Vídeo da Seção Sobre
+    document.addEventListener("DOMContentLoaded", function () {
+      const video = document.getElementById("videoSobre");
+      const videoWrapper = document.getElementById("videoWrapper");
+
+      const btnPlay = document.getElementById("btnPlay");
+      const iconePlay = document.getElementById("iconePlay");
+      const iconePause = document.getElementById("iconePause");
+
+      const btnMute = document.getElementById("btnMute");
+      const iconeSom = document.getElementById("iconeSom");
+      const iconeMudo = document.getElementById("iconeMudo");
+      const controleVolume = document.getElementById("controleVolume");
+
+      const seekBar = document.getElementById("seekBar");
+      const barraPreenchida = document.getElementById("barraProgressoPreenchida");
+      const tempoAtualEl = document.getElementById("tempoAtual");
+      const tempoTotalEl = document.getElementById("tempoTotal");
+
+      const btnFullscreen = document.getElementById("btnFullscreen");
+      const iconeExpandir = document.getElementById("iconeExpandir");
+      const iconeSairTelaCheia = document.getElementById("iconeSairTelaCheia");
+
+      let arrastandoBarra = false;
+
+      function formatarTempo(segundos) {
+        if (isNaN(segundos) || !isFinite(segundos)) return "00:00";
+        const mins = Math.floor(segundos / 60);
+        const secs = Math.floor(segundos % 60);
+        return `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+      }
+
+      function atualizarIconesPlay() {
+        if (video.paused || video.ended) {
+          iconePlay.style.display = "block";
+          iconePause.style.display = "none";
+        } else {
+          iconePlay.style.display = "none";
+          iconePause.style.display = "block";
+        }
+      }
+
+      function togglePlay() {
+        if (video.paused || video.ended) {
+          video.play();
+        } else {
+          video.pause();
+        }
+        atualizarIconesPlay();
+      }
+
+      btnPlay.addEventListener("click", togglePlay);
+      video.addEventListener("click", togglePlay);
+      video.addEventListener("play", atualizarIconesPlay);
+      video.addEventListener("pause", atualizarIconesPlay);
+      video.addEventListener("ended", atualizarIconesPlay);
+
+      video.addEventListener("loadedmetadata", function () {
+        tempoTotalEl.textContent = formatarTempo(video.duration);
+      });
+
+      video.addEventListener("timeupdate", function () {
+        if (!arrastandoBarra && video.duration) {
+          const porcentagem = (video.currentTime / video.duration) * 100;
+          seekBar.value = porcentagem;
+          barraPreenchida.style.width = `${porcentagem}%`;
+          tempoAtualEl.textContent = formatarTempo(video.currentTime);
+        }
+      });
+
+      seekBar.addEventListener("input", function () {
+        arrastandoBarra = true;
+        const porcentagem = parseFloat(this.value);
+        barraPreenchida.style.width = `${porcentagem}%`;
+        if (video.duration) {
+          const novoTempo = (porcentagem / 100) * video.duration;
+          tempoAtualEl.textContent = formatarTempo(novoTempo);
+        }
+      });
+
+      seekBar.addEventListener("change", function () {
+        const porcentagem = parseFloat(this.value);
+        if (video.duration) {
+          video.currentTime = (porcentagem / 100) * video.duration;
+        }
+        arrastandoBarra = false;
+      });
+
+      function atualizarIconeVolume() {
+        if (video.muted || video.volume === 0) {
+          iconeSom.style.display = "none";
+          iconeMudo.style.display = "block";
+        } else {
+          iconeSom.style.display = "block";
+          iconeMudo.style.display = "none";
+        }
+      }
+
+      controleVolume.addEventListener("input", function () {
+        video.volume = parseFloat(this.value);
+        video.muted = video.volume === 0;
+        atualizarIconeVolume();
+      });
+
+      btnMute.addEventListener("click", function () {
+        video.muted = !video.muted;
+        if (video.muted) {
+          controleVolume.value = 0;
+        } else {
+          if (video.volume === 0) video.volume = 1;
+          controleVolume.value = video.volume;
+        }
+        atualizarIconeVolume();
+      });
+
+      function alternarTelaCheia() {
+        if (!document.fullscreenElement) {
+          if (videoWrapper.requestFullscreen) {
+            videoWrapper.requestFullscreen();
+          } else if (videoWrapper.webkitRequestFullscreen) {
+            videoWrapper.webkitRequestFullscreen();
+          }
+        } else {
+          if (document.exitFullscreen) {
+            document.exitFullscreen();
+          } else if (document.webkitExitFullscreen) {
+            document.webkitExitFullscreen();
+          }
+        }
+      }
+
+      btnFullscreen.addEventListener("click", alternarTelaCheia);
+
+      document.addEventListener("fullscreenchange", function () {
+        const emTelaCheia = document.fullscreenElement === videoWrapper;
+        iconeExpandir.style.display = emTelaCheia ? "none" : "block";
+        iconeSairTelaCheia.style.display = emTelaCheia ? "block" : "none";
+      });
+    });
+
+    // Interatividade nos pontos do Mapa de Minas Gerais
+    const mapSelectionText = document.getElementById('mapSelectionText');
+    document.querySelectorAll('.map-node').forEach(node => {
+      node.style.cursor = 'pointer';
+      node.addEventListener('click', () => {
+        const region = node.dataset.region;
+        const desc = node.dataset.desc;
+        mapSelectionText.innerHTML = `<strong>${region} (MG):</strong> ${desc}`;
+      });
+    });
+
+    document.getElementById('atalaiaPin').style.cursor = 'pointer';
+    document.getElementById('atalaiaPin').addEventListener('click', () => {
+      mapSelectionText.innerHTML =
+        `<strong>Atalaia em Missões (MG):</strong> Núcleo de atuação e referência em Minas Gerais (CNPJ 36.617.964/0001-20).`;
+    });
+
+    // Scroll Reveal
+    const revealElements = document.querySelectorAll('.reveal-on-scroll');
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry, idx) => {
+          if (entry.isIntersecting) {
+            setTimeout(() => {
+              entry.target.classList.add('revealed');
+            }, idx * 90);
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.14 }
+    );
+    revealElements.forEach(el => observer.observe(el));
+
+    // Botão Flutuante Subir ao Topo
+    const scrollTopBtn = document.getElementById('scrollTopBtn');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 320) {
+        scrollTopBtn.classList.add('visible');
+      } else {
+        scrollTopBtn.classList.remove('visible');
+      }
+    });
+
+    scrollTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>

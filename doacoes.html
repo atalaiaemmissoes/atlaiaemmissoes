@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="description" content="Faça sua Doação via PIX ou Seja um Patrocinador — Atalaia em Missões (CNPJ 36.617.964/0001-20). Transparência total e apoio às famílias carentes." />
+  <title>Doações | Atalaia em Missões</title>
+
+  <!-- Favicon PNG + SVG inline -->
+  <link rel="icon" type="image/png" href="ATALAIA2.png" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070b12'/%3E%3Cpath d='M32 10L50 22v20L32 54 14 42V22l18-12z' fill='none' stroke='%2338bdf8' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='8' fill='%232563eb'/%3E%3C/svg%3E"
+  />
+
+  <!-- Fontes e Ícones -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- CSS separado da página de doações -->
+  <link rel="stylesheet" href="doacoes.css" />
+</head>
+<body id="topo">
+
+  <!-- Barra de progresso ao rolar -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Barra Superior Institucional -->
+  <div class="top-utility-bar">
+    <div class="container top-utility-inner">
+      <div class="top-utility-left">
+        <span class="badge-live">JESUS TE AMA!</span>
+        <span class="cnpj-text">issão: <strong>Nosso foco é pregar o evangelho de Jesus.</strong></span>
+      </div>
+      <div class="top-utility-right">
+        <a href="sobre.html">Transparência</a>
+        <span>•</span>
+        <a href="#painel-pix">Como Ajudar</a>
+        <span>•</span>
+        <a href="contato.html">Contato</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navegação Principal -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo" aria-label="Atalaia em Missões - Início">
+        <span class="brand-logo-frame">
+          <img
+            src="ATALAIA1.png"
+            alt="Logo Atalaia em Missões"
+            class="brand-logo-img js-brand-logo-img"
+          />
+          <svg class="brand-logo-fallback" viewBox="0 0 48 48" width="38" height="38" aria-hidden="true">
+            <rect x="2" y="2" width="44" height="44" rx="11" fill="#070b12" stroke="#2563eb" stroke-width="2.5" />
+            <polygon points="24,9 38,18 38,30 24,39 10,30 10,18" fill="none" stroke="#38bdf8" stroke-width="2.4" />
+            <circle cx="24" cy="24" r="6" fill="#2563eb" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">ATALAIA</span>
+          <span class="brand-subtitle">EM MISSÕES</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="doacoes.html" class="active" aria-current="page">Doar</a>
+        <a href="imagens.html">Galeria</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contato</a>
+        <a href="missoes.html">Missões</a>
+        <a href="Bíblia.html">|Bíblia</a>
+      </nav>
+
+      <!-- Redes Sociais na Nav -->
+      <div class="nav-socials" aria-label="Redes sociais">
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="#painel-pix" class="btn-nav-donate">
+          <i class="fa-brands fa-pix"></i> DOAR VIA PIX
+          <span class="btn-shine-sweep" aria-hidden="true"></span>
+        </a>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Abrir menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Barra de Agenda da Próxima Missão (Logo Abaixo da Nav) -->
+  <section class="mission-ticker-bar" aria-label="Agenda da próxima missão">
+    <div class="container mission-ticker-inner">
+      <div class="mission-emblems">
+        <div class="emblem-circle emblem-blue" title="Campo Missionário MG">
+          <i class="fa-solid fa-location-dot"></i>
+        </div>
+      </div>
+
+      <div class="mission-schedule-info">
+        <div class="mission-meta-line">
+          <span>MISSÃO BAHIA 2027</span>
+          <span class="meta-pipe">|</span>
+          <span>De 14 de Janeiro</span>
+          <span class="meta-pipe">|</span>
+          <span>Até 25 de Janeiro</span>
+        </div>
+        <div class="mission-location-line">
+          SALVADOR • ANDORINHA
+        </div>
+      </div>
+
+      <a href="Voluntários.html" class="btn-mission-action">
+        PARTICIPAR
+      </a>
+
+      <button
+        type="button"
+        class="btn-next-missions"
+        id="toggleAgendaBtn"
+        aria-expanded="false"
+        aria-controls="upcomingMissionsDrawer"
+      >
+        <span class="next-missions-label">
+          PRÓXIMAS<br />MISSÕES
+        </span>
+        <span class="next-missions-circle">
+          <i class="fa-solid fa-chevron-down"></i>
+        </span>
+      </button>
+    </div>
+
+    <!-- Gaveta Expansível com a Agenda de Próximas Missões -->
+    <div class="upcoming-missions-drawer" id="upcomingMissionsDrawer" aria-hidden="true">
+      <div class="container upcoming-missions-grid">
+        <div class="agenda-item">
+          <span class="agenda-date">PRÓXIMA MISSÃO</span>
+          <strong>SEM PREVISÃO</strong>
+          <small>SEM PREVISÃO</small>
+        </div>
+        <div class="agenda-item">
+          <span class="agenda-date">PRÓXIMA MISSÃO</span>
+          <strong>SEM PREVISÃO</strong>
+          <small>SEM PREVISÃO</small>
+        </div>
+        <div class="agenda-item">
+          <span class="agenda-date">PRÓXIMA MISSÃO</span>
+          <strong>SEM PREVISÃO</strong>
+          <small>SEM PREVISÃO</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conteúdo Principal -->
+  <main class="donations-page">
+
+    <!-- Carrossel Amplo no Início da Página (Abaixo da Nav / Agenda) -->
+    <section class="top-works-carousel-section" id="trabalhos-carrossel" aria-label="Carrossel de imagens dos trabalhos e entregas">
+      <div class="container">
+        <div class="featured-carousel-header">
+          <div class="featured-carousel-titles">
+            <span class="section-tag"><i class="fa-regular fa-image"></i> REGISTROS EM PNG • ATO ACONTECENDO</span>
+            <h1>Imagens dos Trabalhos e Entregas às Famílias</h1>
+            <p>
+              Veja em imagens <strong>PNG</strong> o momento real em que as doações chegam às mãos de quem precisa. Clique em qualquer imagem para ampliar.
+            </p>
+          </div>
+
+          <div class="carousel-controls-bar">
+            <button type="button" class="carousel-nav-btn" id="worksPrevBtn" aria-label="Slide anterior">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <div class="carousel-dots" id="worksDots" role="tablist" aria-label="Indicadores do carrossel"></div>
+            <button type="button" class="carousel-nav-btn" id="worksNextBtn" aria-label="Próximo slide">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="featured-carousel-viewport" id="worksViewport">
+          <div class="featured-carousel-track" id="worksTrack">
+            <article
+              class="featured-work-card png-trigger"
+              data-img="trabalho-cestas-basicas.png"
+              data-title="Entrega de Cestas Básicas às Famílias Carentes"
+              data-desc="Registro real da entrega de alimentos diretamente nos lares atendidos pela Atalaia em Missões."
+            >
+              <div class="featured-png-frame">
+                <img src="trabalho-cestas-basicas.png" alt="Entrega de Cestas Básicas PNG" class="js-work-png" />
+                <span class="png-corner-badge">PNG</span>
+                <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              </div>
+              <div class="featured-work-body">
+                <h2>Entrega de Cestas Básicas</h2>
+                <p>Alimentos entregues diretamente às famílias carentes com transparência e registro real do ato acontecendo.</p>
+              </div>
+            </article>
+
+            <article
+              class="featured-work-card png-trigger"
+              data-img="trabalho-carreta-doacoes.png"
+              data-title="Carregamento e Transporte da Carreta de Doações"
+              data-desc="A carreta carregada com roupas, calçados, água mineral, móveis e cestas rumo ao campo missionário."
+            >
+              <div class="featured-png-frame">
+                <img src="trabalho-carreta-doacoes.png" alt="Carreta de Doações PNG" class="js-work-png" />
+                <span class="png-corner-badge">PNG</span>
+                <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              </div>
+              <div class="featured-work-body">
+                <h2>Carreta Levando as Doações</h2>
+                <p>Todo ano lutamos para custear a instituição e a carreta que transporta toneladas de esperança às famílias.</p>
+              </div>
+            </article>
+
+            <article
+              class="featured-work-card png-trigger"
+              data-img="trabalho-roupas-calcados.png"
+              data-title="Distribuição de Roupas, Calçados e Água Mineral"
+              data-desc="Voluntários organizando e entregando roupas, calçados e água potável para crianças e adultos."
+            >
+              <div class="featured-png-frame">
+                <img src="trabalho-roupas-calcados.png" alt="Distribuição de Roupas e Calçados PNG" class="js-work-png" />
+                <span class="png-corner-badge">PNG</span>
+                <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              </div>
+              <div class="featured-work-body">
+                <h2>Roupas, Calçados e Água</h2>
+                <p>Cuidado digno com vestuário, calçados e água mineral potável para crianças, jovens e adultos.</p>
+              </div>
+            </article>
+
+            <article
+              class="featured-work-card png-trigger"
+              data-img="trabalho-moveis-construcao.png"
+              data-title="Apoio com Móveis e Materiais de Construção"
+              data-desc="Reestruturação de lares humildes com móveis e materiais de construção doados."
+            >
+              <div class="featured-png-frame">
+                <img src="trabalho-moveis-construcao.png" alt="Móveis e Materiais de Construção PNG" class="js-work-png" />
+                <span class="png-corner-badge">PNG</span>
+                <span class="zoom-hint"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              </div>
+              <div class="featured-work-body">
+                <h2>Móveis e Construção</h2>
+                <p>Transformando moradias precárias em lares mais seguros, estruturados e acolhedores.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção Explicativa: Transparência Total + Luta Anual pela Instituição e pela Carreta -->
+    <section class="mission-truth-section" id="transparencia-doacao">
+      <div class="container truth-grid">
+
+        <article class="truth-card anim-card reveal-on-scroll">
+          <div class="truth-icon-badge blue">
+            <i class="fa-solid fa-eye"></i>
+          </div>
+          <span class="truth-kicker">TRANSPARÊNCIA REAL E COMPROVADA</span>
+          <h2>Todas as doações vão para famílias carentes e mostramos o ato acontecendo</h2>
+          <p>
+            Na <strong>Atalaia em Missões</strong>, cada oferta e cada item arrecadado tem destino certo: <strong>famílias em situação de vulnerabilidade</strong>. Fazemos questão de registrar e mostrar para quem doa o momento real da entrega acontecendo, com respeito, dignidade e prestação de contas clara.
+          </p>
+          <ul class="truth-checklist">
+            <li><i class="fa-solid fa-circle-check"></i> Entrega direta nas comunidades e lares necessitados.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Registros reais em fotos e vídeos mostrando a entrega acontecendo.</li>
+            <li><i class="fa-solid fa-circle-check"></i> Instituição formalizada sob o CNPJ <strong>36.617.964/0001-20</strong>.</li>
+          </ul>
+        </article>
+
+        <article class="truth-card highlight-truck-card anim-card reveal-on-scroll">
+          <div class="truth-icon-badge gold">
+            <i class="fa-solid fa-truck-moving"></i>
+          </div>
+          <span class="truth-kicker">NOSSA LUTA ANUAL • MANUTENÇÃO &amp; TRANSPORTE</span>
+          <h2>Todo ano enfrentamos uma grande luta para manter a instituição e pagar a carreta</h2>
+          <p>
+            Para que as doações saiam do depósito e cheguem até as famílias no sertão e nas regiões mais distantes, travamos <strong>todo ano uma luta com muito esforço</strong> para arrecadar recursos financeiros. Esse valor é fundamental para <strong>manter a instituição em funcionamento</strong> e <strong>pagar o frete da carreta que transporta toneladas de doações</strong>.
+          </p>
+          <div class="truck-cost-pillars">
+            <div class="pillar-box">
+              <i class="fa-solid fa-house-chimney-medical"></i>
+              <div>
+                <strong>Manutenção da Obra</strong>
+                <small>Estrutura, armazenamento, triagem e apoio contínuo.</small>
+              </div>
+            </div>
+            <div class="pillar-box">
+              <i class="fa-solid fa-truck-front"></i>
+              <div>
+                <strong>Frete da Carreta Missionária</strong>
+                <small>Combustível, logística e transporte pesado até o campo.</small>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Painel Exclusivo de Doação via PIX -->
+    <section class="donation-checkout-section" id="painel-pix">
+      <div class="container checkout-grid">
+
+        <!-- Coluna Esquerda: PIX -->
+        <div class="checkout-card anim-card reveal-on-scroll">
+          <div class="checkout-security-header">
+            <div class="lock-title-wrap">
+              <span class="shield-pulse-icon"><i class="fa-brands fa-pix"></i></span>
+              <div>
+                <h2>Doação Exclusiva via PIX</h2>
+                <p>Escolha o valor de referência, copie a chave CNPJ e transfira direto no aplicativo do seu banco.</p>
+              </div>
+            </div>
+            <span class="ssl-verified-tag">
+              <i class="fa-solid fa-shield-check"></i> PIX OFICIAL CNPJ
+            </span>
+          </div>
+
+          <!-- Passo 1: Valor de Referência -->
+          <div class="checkout-step">
+            <label class="step-heading">1. Escolha o valor de referência (R$)</label>
+            <div class="amount-presets" role="group" aria-label="Valores sugeridos de doação">
+              <button type="button" class="amount-chip" data-amount="30">R$ 30</button>
+              <button type="button" class="amount-chip active" data-amount="50">R$ 50</button>
+              <button type="button" class="amount-chip" data-amount="100">R$ 100</button>
+              <button type="button" class="amount-chip" data-amount="200">R$ 200</button>
+              <button type="button" class="amount-chip" data-amount="500">R$ 500</button>
+            </div>
+
+            <div class="custom-amount-wrap">
+              <span class="currency-prefix">R$</span>
+              <input
+                type="number"
+                id="donationAmount"
+                min="1"
+                step="1"
+                value="50"
+                aria-label="Valor de referência em reais"
+              />
+              <span class="custom-amount-hint">Ou digite outro valor</span>
+            </div>
+          </div>
+
+          <!-- Passo 2: Chave PIX e QR Code -->
+          <div class="checkout-step">
+            <label class="step-heading">2. Transfira usando a chave PIX CNPJ</label>
+            <div class="pix-box">
+              <div class="pix-qr-column">
+                <div class="pix-qr-frame" title="QR Code PIX Atalaia em Missões">
+                  <svg viewBox="0 0 140 140" width="136" height="136" aria-label="QR Code PIX">
+                    <rect width="140" height="140" rx="10" fill="#ffffff" />
+                    <g fill="#070b12">
+                      <rect x="12" y="12" width="34" height="34" rx="4" />
+                      <rect x="18" y="18" width="22" height="22" fill="#ffffff" />
+                      <rect x="23" y="23" width="12" height="12" />
+
+                      <rect x="94" y="12" width="34" height="34" rx="4" />
+                      <rect x="100" y="18" width="22" height="22" fill="#ffffff" />
+                      <rect x="105" y="23" width="12" height="12" />
+
+                      <rect x="12" y="94" width="34" height="34" rx="4" />
+                      <rect x="18" y="100" width="22" height="22" fill="#ffffff" />
+                      <rect x="23" y="105" width="12" height="12" />
+
+                      <rect x="56" y="14" width="8" height="8" />
+                      <rect x="72" y="14" width="12" height="8" />
+                      <rect x="56" y="30" width="16" height="8" />
+                      <rect x="14" y="56" width="12" height="8" />
+                      <rect x="34" y="56" width="16" height="12" />
+                      <rect x="58" y="56" width="24" height="24" rx="4" fill="#2563eb" />
+                      <rect x="90" y="56" width="12" height="16" />
+                      <rect x="110" y="56" width="18" height="8" />
+                      <rect x="56" y="88" width="10" height="16" />
+                      <rect x="74" y="94" width="16" height="10" />
+                      <rect x="98" y="88" width="14" height="14" />
+                      <rect x="118" y="96" width="10" height="32" />
+                      <rect x="56" y="114" width="28" height="14" />
+                      <rect x="92" y="114" width="18" height="14" />
+                    </g>
+                  </svg>
+                </div>
+                <span class="pix-qr-caption">Favorecido: <strong>Atalaia em Missões</strong></span>
+              </div>
+
+              <div class="pix-details-column">
+                <span class="pix-badge"><i class="fa-brands fa-pix"></i> CHAVE PIX OFICIAL (CNPJ)</span>
+                <p class="pix-instructions">
+                  Copie a chave CNPJ abaixo e faça a transferência no app do seu banco. Valor selecionado: <strong id="pixSelectedValueText">R$ 50,00</strong>.
+                </p>
+
+                <div class="pix-copy-row">
+                  <input
+                    type="text"
+                    id="pixKeyInput"
+                    value="36.617.964/0001-20"
+                    readonly
+                    aria-label="Chave PIX CNPJ"
+                  />
+                  <button type="button" class="btn-copy-pix" id="copyPixBtn">
+                    <i class="fa-regular fa-copy"></i> <span id="copyPixLabel">Copiar Chave</span>
+                  </button>
+                </div>
+
+                <div class="pix-confirm-row">
+                  <button type="button" class="btn-confirm-pix-receipt" id="confirmPixBtn">
+                    <i class="fa-brands fa-whatsapp"></i> Enviar Comprovante pelo WhatsApp
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coluna Direita: Segurança do PIX -->
+        <aside class="security-sidebar">
+          <div class="max-security-card anim-card reveal-on-scroll">
+            <div class="max-security-top">
+              <div class="vault-badge">
+                <i class="fa-solid fa-shield-halved"></i>
+              </div>
+              <div>
+                <span class="sec-kicker">TRANSFERÊNCIA DIRETA</span>
+                <h3>Segurança no PIX</h3>
+              </div>
+            </div>
+
+            <p class="sec-intro">
+              Ao doar exclusivamente via <strong>PIX</strong>, você não digita dados bancários ou sensíveis no site — toda a confirmação ocorre dentro do seu banco.
+            </p>
+
+            <ul class="security-layers-list">
+              <li>
+                <span class="layer-icon"><i class="fa-solid fa-lock"></i></span>
+                <div>
+                  <strong>Sem Dados Sensíveis no Site</strong>
+                  <small>Nenhum número de cartão ou senha é solicitado na página.</small>
+                </div>
+              </li>
+              <li>
+                <span class="layer-icon"><i class="fa-solid fa-certificate"></i></span>
+                <div>
+                  <strong>CNPJ Oficial Conferido</strong>
+                  <small>Titularidade: Atalaia em Missões (36.617.964/0001-20).</small>
+                </div>
+              </li>
+              <li>
+                <span class="layer-icon"><i class="fa-solid fa-video"></i></span>
+                <div>
+                  <strong>Prestação de Contas em Foto e Vídeo</strong>
+                  <small>Mostramos as entregas acontecendo para as famílias carentes.</small>
+                </div>
+              </li>
+            </ul>
+
+            <div class="security-stamps-row">
+              <span class="stamp-pill"><i class="fa-brands fa-pix"></i> PIX DIRETO</span>
+              <span class="stamp-pill"><i class="fa-solid fa-shield"></i> LGPD PROTEGIDO</span>
+            </div>
+          </div>
+
+          <div class="quick-help-card anim-card reveal-on-scroll">
+            <h4><i class="fa-brands fa-whatsapp"></i> Quer combinar retirada ou entrega de itens?</h4>
+            <p>
+              Fale direto com a equipe da <strong>Atalaia em Missões</strong> pelo WhatsApp para agendar doações físicas.
+            </p>
+            <a
+              href="https://wa.me/5531975694706?text=Ol%C3%A1%21%20Gostaria%20de%20fazer%20uma%20doa%C3%A7%C3%A3o%20para%20a%20Atalaia%20em%20Miss%C3%B5es."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="sidebar-wa-btn"
+            >
+              <i class="fa-brands fa-whatsapp"></i> (31) 97569-4706
+            </a>
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+    <!-- Seção SEJA UM PATROCINADOR -->
+    <section class="sponsor-section" id="seja-patrocinador">
+      <div class="container">
+        <div class="sponsor-banner anim-card reveal-on-scroll">
+          <div class="sponsor-content">
+            <span class="sponsor-badge">
+              <i class="fa-solid fa-handshake-angle"></i> PARCERIA INSTITUCIONAL &amp; SOCIAL
+            </span>
+            <h2>SEJA UM PATROCINADOR</h2>
+            <p>
+              Empresas, comércios e apoiadores podem se tornar <strong>patrocinadores da Atalaia em Missões</strong> para fortalecer nossa luta anual na manutenção da obra, no transporte da carreta e na entrega direta de alimentos e apoio às famílias carentes.
+            </p>
+
+            <div class="sponsor-perks-grid">
+              <div class="sponsor-perk">
+                <i class="fa-solid fa-award"></i>
+                <div>
+                  <strong>Apoio Direto à Causa</strong>
+                  <small>Ajude a viabilizar missões, carreta e assistência social.</small>
+                </div>
+              </div>
+              <div class="sponsor-perk">
+                <i class="fa-solid fa-bullhorn"></i>
+                <div>
+                  <strong>Reconhecimento nos Projetos</strong>
+                  <small>Divulgação institucional da parceria nas ações e campanhas.</small>
+                </div>
+              </div>
+              <div class="sponsor-perk">
+                <i class="fa-solid fa-file-shield"></i>
+                <div>
+                  <strong>Transparência e Registro</strong>
+                  <small>Prestação de contas e registros reais das entregas.</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="sponsor-actions">
+              <a
+                href="https://wa.me/5531975694706?text=Ol%C3%A1%21%20Quero%20saber%20como%20SER%20UM%20PATROCINADOR%20da%20Atalaia%20em%20Miss%C3%B5es%20(CNPJ%2036.617.964%2F0001-20)."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-sponsor-primary"
+              >
+                <i class="fa-brands fa-whatsapp"></i> Quero Ser Patrocinador
+                <span class="btn-shine-sweep" aria-hidden="true"></span>
+              </a>
+              <a href="#painel-pix" class="btn-sponsor-secondary">
+                <i class="fa-brands fa-pix"></i> Patrocinar via PIX (CNPJ 36.617.964/0001-20)
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Ícones: Tudo o Que Você Pode Doar -->
+    <section class="donation-types-section" id="tipos-doacao">
+      <div class="container">
+        <div class="section-header-center reveal-on-scroll">
+          <span class="section-tag"><i class="fa-solid fa-boxes-stacked"></i> FORMAS DE ABENÇOAR</span>
+          <h2>O Que Você Pode Doar</h2>
+          <p>
+            Além de contribuições via PIX, recebemos doações materiais essenciais que são levadas na carreta missionária diretamente para famílias carentes.
+          </p>
+        </div>
+
+        <div class="donation-types-grid">
+          <article class="donation-type-card anim-card reveal-on-scroll">
+            <div class="type-icon-circle">
+              <i class="fa-solid fa-shirt"></i>
+            </div>
+            <h3>Roupas</h3>
+            <p>Roupas masculinas, femininas, infantis e agasalhos em bom estado de uso.</p>
+            <a
+              href="https://wa.me/5531975694706?text=Ol%C3%A1%21%20Quero%20doar%20ROUPAS%20para%20a%20Atalaia%20em%20Miss%C3%B5es."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="type-donate-link"
+            >
+              Doar Roupas <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </article>
+
+          <article class="donation-type-card anim-card reveal-on-scroll">
+            <div class="type-icon-circle">
+              <i class="fa-solid fa-basket-shopping"></i>
+            </div>
+            <h3>Cesta Básica</h3>
+            <p>Alimentos não perecíveis e cestas completas para matar a fome de famílias carentes.</p>
+            <a
+              href="https://wa.me/5531975694706?text=Ol%C3%A1%21%20Quero%20doar%20CESTA%20B%C3%81SICA%20para%20a%20Atalaia%20em%20Miss%C3%B5es."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="type-donate-link"
+            >
+              Doar Cesta Básica <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </article>
+
+          <article class="donation-type-card anim-card reveal-on-scroll">
+            <div class="type-icon-circle">
+              <i class="fa-solid fa-hand-holding-dollar"></i>
+            </div>
+            <h3>Dinheiro (PIX)</h3>
+            <p>Ofertas via PIX que mantêm a instituição e pagam o frete da carreta.</p>
+            <a href="#painel-pix" class="type-donate-link">
+              Doar via PIX <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </article>
+
+          <article class="donation-type-card anim-card reveal-on-scroll">
+            <div class="type-icon-circle">
+              <i class="fa-solid fa-shoe-prints"></i>
+            </div>
+            <h3>Calçados</h3>
+            <p>Tênis, sandálias, chinelos e sapatos para crianças, jovens e adultos.</p>
+            <a
+              href="https://wa.me/5531975694706?text=Ol%C3%A1%21%20Quero%20doar%20CAL%C3%87ADOS%20para%20a%20Atalaia%20em%20Miss%C3%B5es."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="type-donate-link"
+            >
+              Doar Calçados <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </article>
+
+          <article class="donation-type-card anim-card reveal-on-scroll">
+            <div class="type-icon-circle">
+              <i class="fa-solid fa-bottle-water"></i>
+            </div>
+            <h3>Água Mineral</h3>
+            <p>Fardos e galões de água potável para regiões afetadas pela seca.</p>
+            <a
+              href="https://wa.me/5531975694706?text=Ol%C3%A1%21%20Quero%20doar%20%C3%81GUA%20MINERAL%20para%20a%20Atalaia%20em%20Miss%C3%B5es."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="type-donate-link"
+            >
+              Doar Água Mineral <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </article>
+
+          <article class="donation-type-card anim-card reveal-on-scroll">
+            <div class="type-icon-circle">
+              <i class="fa-solid fa-couch"></i>
+            </div>
+            <h3>Móveis</h3>
+            <p>Camas, colchões, mesas, fogões, geladeiras e utensílios para estruturar lares.</p>
+            <a
+              href="https://wa.me/5531975694706?text=Ol%C3%A1%21%20Quero%20doar%20M%C3%93VEIS%20para%20a%20Atalaia%20em%20Miss%C3%B5es."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="type-donate-link"
+            >
+              Doar Móveis <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </article>
+
+          <article class="donation-type-card anim-card reveal-on-scroll">
+            <div class="type-icon-circle">
+              <i class="fa-solid fa-trowel-bricks"></i>
+            </div>
+            <h3>Materiais de Construção</h3>
+            <p>Cimento, tijolos, telhas, tintas e ferramentas para reformar casas humildes.</p>
+            <a
+              href="https://wa.me/5531975694706?text=Ol%C3%A1%21%20Quero%20doar%20MATERIAIS%20DE%20CONSTRU%C3%87%C3%83O%20para%20a%20Atalaia%20em%20Miss%C3%B5es."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="type-donate-link"
+            >
+              Doar Materiais <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modal Lightbox para Ampliar Imagens PNG -->
+  <div class="png-lightbox" id="pngLightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="png-lightbox-backdrop" id="pngLightboxBackdrop"></div>
+    <div class="png-lightbox-box">
+      <button type="button" class="png-lightbox-close" id="pngLightboxClose" aria-label="Fechar imagem">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <img src="" alt="" id="lightboxImg" />
+      <div class="png-lightbox-caption">
+        <h3 id="lightboxTitle">Título</h3>
+        <p id="lightboxDesc">Descrição</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Rodapé -->
+  <footer class="site-footer" id="contato">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="" class="brand-logo" aria-label="Atalaia em Missões - Topo">
+          <span class="brand-logo-frame">
+            <img
+              src="#"
+              alt="Logo Atalaia em Missões"
+              class="brand-logo-img js-brand-logo-img"
+            />
+          <span class="brand-text">
+            <span class="brand-title">ATALAIA</span>
+            <span class="brand-subtitle">EM MISSÕES</span>
+        </a>
+        <p>
+          Instituição comprometida com missões, cuidado humano e transparência.
+          <br />ENDEREÇO: <strong>Rua Nossa Senhora de Fátima, Belo Horizonte, CEP: 30230-000</strong> • Minas Gerais, Brasil.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <a href="Index.html">Início</a>
+        <a href="doacoes.html">Doar</a>
+        <a href="imagens.html">Galeria</a>
+        <a href="index.html#sobre-missao">Sobre</a>
+        <a href="contato.html">Contato</a>
+        <a href="biblia.html">Bíblia</a>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Atendimento</h4>
+        <p><i class="fa-solid fa-building-columns"></i>Casa Internacional de Missoes</p>
+        <p><i class="fa-solid fa-location-dot"></i> Belo horizonte — MG</p>
+        <p><i class="fa-solid fa-envelope"></i> secretariaatalaiaemmissoes@gmail.com</p>
+        <a
+          href="https://wa.me/5531975694706?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20Atalaia%20em%20Miss%C3%B5es%20(CNPJ%2036.617.964%2F0001-20)."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-wa-link"
+        >
+          <i class="fa-brands fa-whatsapp"></i> Falar no WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© <span id="currentYear">2026</span> Atalaia em Missões. Todos os direitos reservados.</span>
+        <span>Instituição sem fins lucrativos.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante de Subir ao Topo -->
+  <button type="button" class="floating-top-btn" id="scrollTopBtn" aria-label="Subir ao topo" title="Subir ao topo">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- Botão Flutuante de WhatsApp: (31) 97569-4706 -->
+  <a
+    href="https://wa.me/5531975694706?text=Ol%C3%A1%21%20Gostaria%20de%20fazer%20uma%20doa%C3%A7%C3%A3o%20para%20a%20Atalaia%20em%20Miss%C3%B5es."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-whatsapp-btn"
+    aria-label="Falar pelo WhatsApp (31) 97569-4706"
+    title="WhatsApp: (31) 97569-4706"
+  >
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script>
+    // Animação de entrada ao rolar
+    const revealEls = document.querySelectorAll(".reveal-on-scroll");
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry, idx) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            if (entry.target.classList.contains("anim-card")) {
+              setTimeout(() => {
+                entry.target.classList.add("card-entered");
+              }, idx * 70);
+            }
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+    revealEls.forEach((el) => revealObserver.observe(el));
+
+    // Carrossel amplo de imagens no topo da página
+    const worksTrack = document.getElementById("worksTrack");
+    const worksViewport = document.getElementById("worksViewport");
+    const worksPrevBtn = document.getElementById("worksPrevBtn");
+    const worksNextBtn = document.getElementById("worksNextBtn");
+    const worksDots = document.getElementById("worksDots");
+    const workCards = Array.from(worksTrack.querySelectorAll(".featured-work-card"));
+
+    let currentSlide = 0;
+
+    function getVisibleCardsCount() {
+      if (window.innerWidth <= 680) return 1;
+      if (window.innerWidth <= 1020) return 2;
+      return 3;
+    }
+
+    function getMaxSlide() {
+      return Math.max(0, workCards.length - getVisibleCardsCount());
+    }
+
+    function renderDots() {
+      const maxSlide = getMaxSlide();
+      worksDots.innerHTML = "";
+      for (let i = 0; i <= maxSlide; i++) {
+        const dot = document.createElement("button");
+        dot.type = "button";
+        dot.className = "carousel-dot" + (i === currentSlide ? " active" : "");
+        dot.setAttribute("aria-label", `Ir para slide ${i + 1}`);
+        dot.addEventListener("click", () => goToSlide(i));
+        worksDots.appendChild(dot);
+      }
+    }
+
+    function goToSlide(index) {
+      const maxSlide = getMaxSlide();
+      if (index < 0) currentSlide = maxSlide;
+      else if (index > maxSlide) currentSlide = 0;
+      else currentSlide = index;
+
+      const cardWidth = workCards[0]?.getBoundingClientRect().width || 0;
+      const gap = parseFloat(getComputedStyle(worksTrack).gap) || 18;
+      worksTrack.style.transform = `translateX(-${currentSlide * (cardWidth + gap)}px)`;
+
+      worksDots.querySelectorAll(".carousel-dot").forEach((dot, idx) => {
+        dot.classList.toggle("active", idx === currentSlide);
+      });
+    }
+
+    worksPrevBtn.addEventListener("click", () => goToSlide(currentSlide - 1));
+    worksNextBtn.addEventListener("click", () => goToSlide(currentSlide + 1));
+
+    let autoCarousel = setInterval(() => goToSlide(currentSlide + 1), 4500);
+    worksViewport.addEventListener("mouseenter", () => clearInterval(autoCarousel));
+    worksViewport.addEventListener("mouseleave", () => {
+      autoCarousel = setInterval(() => goToSlide(currentSlide + 1), 4500);
+    });
+
+    window.addEventListener("resize", () => {
+      renderDots();
+      goToSlide(Math.min(currentSlide, getMaxSlide()));
+    });
+
+    renderDots();
+    goToSlide(0);
+
+    // Controle de valores de referência do PIX
+    const amountChips = document.querySelectorAll(".amount-chip");
+    const donationAmountInput = document.getElementById("donationAmount");
+    const pixSelectedValueText = document.getElementById("pixSelectedValueText");
+
+    function formatBRL(val) {
+      const num = Math.max(1, Number(val) || 50);
+      return num.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+    }
+
+    function syncAmountDisplays() {
+      pixSelectedValueText.textContent = formatBRL(donationAmountInput.value);
+    }
+
+    amountChips.forEach((chip) => {
+      chip.addEventListener("click", () => {
+        amountChips.forEach((c) => c.classList.remove("active"));
+        chip.classList.add("active");
+        donationAmountInput.value = chip.dataset.amount;
+        syncAmountDisplays();
+      });
+    });
+
+    donationAmountInput.addEventListener("input", () => {
+      amountChips.forEach((c) => {
+        c.classList.toggle("active", c.dataset.amount === donationAmountInput.value);
+      });
+      syncAmountDisplays();
+    });
+
+    // Copiar chave PIX
+    const copyPixBtn = document.getElementById("copyPixBtn");
+    const copyPixLabel = document.getElementById("copyPixLabel");
+    const pixKeyInput = document.getElementById("pixKeyInput");
+
+    copyPixBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(pixKeyInput.value);
+      } catch (_) {
+        pixKeyInput.select();
+        document.execCommand("copy");
+      }
+      copyPixLabel.textContent = "Chave Copiada!";
+      copyPixBtn.classList.add("copied");
+      setTimeout(() => {
+        copyPixLabel.textContent = "Copiar Chave";
+        copyPixBtn.classList.remove("copied");
+      }, 2400);
+    });
+
+    // Enviar comprovante PIX pelo WhatsApp
+    const confirmPixBtn = document.getElementById("confirmPixBtn");
+    confirmPixBtn.addEventListener("click", () => {
+      const formatted = formatBRL(donationAmountInput.value);
+      const msg = `Olá! Acabei de realizar uma doação via PIX no valor de ${formatted} para a Atalaia em Missões (CNPJ 36.617.964/0001-20) e gostaria de enviar o comprovante.`;
+      window.open(`https://wa.me/5531975694706?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
+    });
+
+    // Lightbox das imagens PNG dos trabalhos
+    const pngLightbox = document.getElementById("pngLightbox");
+    const pngLightboxBackdrop = document.getElementById("pngLightboxBackdrop");
+    const pngLightboxClose = document.getElementById("pngLightboxClose");
+    const lightboxImg = document.getElementById("lightboxImg");
+    const lightboxTitle = document.getElementById("lightboxTitle");
+    const lightboxDesc = document.getElementById("lightboxDesc");
+
+    document.querySelectorAll(".png-trigger").forEach((card) => {
+      card.addEventListener("click", () => {
+        lightboxImg.src = card.dataset.img || "";
+        lightboxImg.alt = card.dataset.title || "";
+        lightboxTitle.textContent = card.dataset.title || "";
+        lightboxDesc.textContent = card.dataset.desc || "";
+        pngLightbox.classList.add("open");
+        pngLightbox.setAttribute("aria-hidden", "false");
+      });
+    });
+
+    function closeLightbox() {
+      pngLightbox.classList.remove("open");
+      pngLightbox.setAttribute("aria-hidden", "true");
+      lightboxImg.src = "";
+    }
+
+    pngLightboxClose.addEventListener("click", closeLightbox);
+    pngLightboxBackdrop.addEventListener("click", closeLightbox);
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && pngLightbox.classList.contains("open")) {
+        closeLightbox();
+      }
+    });
+
+    // Progresso ao rolar + botão subir ao topo
+    const progressBar = document.getElementById("scrollProgressBar");
+    const scrollTopBtn = document.getElementById("scrollTopBtn");
+
+    window.addEventListener("scroll", () => {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
+      progressBar.style.width = `${pct}%`;
+
+      if (window.scrollY > 260) {
+        scrollTopBtn.classList.add("visible");
+      } else {
+        scrollTopBtn.classList.remove("visible");
+      }
+    });
+
+    scrollTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    // Menu mobile e gaveta de próximas missões
+    const mobileMenuToggle = document.getElementById("mobileMenuToggle");
+    const navLinks = document.getElementById("navLinks");
+    mobileMenuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("open");
+    });
+
+    const toggleAgendaBtn = document.getElementById("toggleAgendaBtn");
+    const upcomingMissionsDrawer = document.getElementById("upcomingMissionsDrawer");
+    toggleAgendaBtn.addEventListener("click", () => {
+      const isOpen = upcomingMissionsDrawer.classList.toggle("open");
+      toggleAgendaBtn.classList.toggle("open", isOpen);
+      toggleAgendaBtn.setAttribute("aria-expanded", String(isOpen));
+      upcomingMissionsDrawer.setAttribute("aria-hidden", String(!isOpen));
+    });
+
+    // Logo PNG com fallback automático em SVG
+    document.querySelectorAll(".js-brand-logo-img").forEach((img) => {
+      const fallback = img.parentElement?.querySelector(".brand-logo-fallback");
+      const showPng = () => {
+        img.style.display = "block";
+        if (fallback) fallback.style.display = "none";
+      };
+      const showFallback = () => {
+        img.style.display = "none";
+        if (fallback) fallback.style.display = "block";
+      };
+      if (img.complete && img.naturalWidth > 0) showPng();
+      else showFallback();
+      img.addEventListener("load", showPng);
+      img.addEventListener("error", showFallback);
+    });
+
+    // Fallback discreto caso algum PNG de trabalho ainda não esteja na pasta
+    document.querySelectorAll(".js-work-png").forEach((img) => {
+      img.addEventListener("error", () => {
+        img.style.opacity = "0.12";
+      });
+    });
+  </script>
+</body>
+</html>

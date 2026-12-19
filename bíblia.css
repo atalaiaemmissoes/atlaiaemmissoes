@@ -1,0 +1,1299 @@
+/* ==========================================================================
+   ATALAIA EM MISSÕES — BÍBLIA COMPLETA EM PORTUGUÊS
+   ========================================================================== */
+
+:root {
+  --bg-black: #070b12;
+  --bg-dark-2: #0d1522;
+  --surface-white: #ffffff;
+  --surface-soft: #f4f7fb;
+  --blue-primary: #1d4ed8;
+  --blue-bright: #2563eb;
+  --blue-glow: #38bdf8;
+  --blue-soft-bg: rgba(37, 99, 235, 0.1);
+  --text-white: #ffffff;
+  --text-muted-light: #cbd5e1;
+  --text-dark: #0f172a;
+  --text-muted-dark: #475569;
+  --border-light: #e2e8f0;
+  --border-dark: rgba(255, 255, 255, 0.12);
+  --whatsapp-green: #22c55e;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --transition: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--surface-soft);
+  color: var(--text-dark);
+  line-height: 1.75;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .brand-title, .btn-nav-donate, .btn-mission-action {
+  font-family: 'Montserrat', sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.reading-progress-track {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  z-index: 1000;
+  background: transparent;
+  pointer-events: none;
+}
+
+.reading-progress-bar {
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, var(--blue-bright), var(--blue-glow));
+  transition: width 0.12s linear;
+}
+
+/* ==========================================================================
+   TOPO: BARRA SUPERIOR + NAV + AGENDA
+   ========================================================================== */
+
+.top-utility-bar {
+  background-color: var(--bg-black);
+  color: var(--text-white);
+  border-bottom: 1px solid var(--border-dark);
+  font-size: 0.8rem;
+  line-height: 1.4;
+  padding: 8px 0;
+}
+
+.top-utility-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.top-utility-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.badge-live {
+  background: var(--blue-bright);
+  color: var(--text-white);
+  font-weight: 700;
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.cnpj-text {
+  color: var(--text-muted-light);
+}
+
+.cnpj-text strong {
+  color: var(--blue-glow);
+}
+
+.top-utility-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-muted-light);
+}
+
+.top-utility-right a:hover {
+  color: var(--blue-glow);
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-light);
+  box-shadow: 0 6px 24px rgba(7, 11, 18, 0.05);
+  line-height: 1.4;
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 76px;
+  gap: 16px;
+}
+
+.brand-logo {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  width: auto;
+}
+
+.brand-logo-img {
+  display: block;
+  width: auto;
+  max-width: 140px;
+  max-height: 44px;
+  height: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  line-height: 1.08;
+}
+
+.brand-title {
+  font-weight: 900;
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+  color: var(--bg-black);
+}
+
+.brand-subtitle {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--blue-bright);
+}
+
+.site-footer .brand-title {
+  color: var(--text-white);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--text-dark);
+}
+
+.nav-links a {
+  position: relative;
+  padding: 6px 0;
+  white-space: nowrap;
+  transition: color var(--transition);
+}
+
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2.5px;
+  background: var(--blue-bright);
+  transition: width var(--transition);
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--blue-bright);
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 100%;
+}
+
+.nav-search-wrap {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.nav-search-form {
+  display: inline-flex;
+  align-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 999px;
+  background: var(--surface-soft);
+  border: 1.5px solid var(--border-light);
+  overflow: hidden;
+  transition: width 0.35s ease, border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.nav-search-form.expanded,
+.nav-search-form:focus-within {
+  width: 225px;
+  background: var(--surface-white);
+  border-color: var(--blue-bright);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.14);
+}
+
+.nav-search-trigger {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--bg-black);
+  font-size: 0.85rem;
+  flex-shrink: 0;
+}
+
+.nav-search-input {
+  width: 0;
+  opacity: 0;
+  border: none;
+  background: transparent;
+  font-size: 0.82rem;
+  color: var(--text-dark);
+  outline: none;
+  padding: 0;
+  transition: width 0.3s ease, opacity 0.25s ease, padding 0.25s ease;
+}
+
+.nav-search-form.expanded .nav-search-input,
+.nav-search-form:focus-within .nav-search-input {
+  width: 100%;
+  opacity: 1;
+  padding: 0 6px 0 8px;
+}
+
+.nav-search-clear {
+  opacity: 0;
+  pointer-events: none;
+  width: 24px;
+  height: 24px;
+  margin-right: 6px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--text-muted-dark);
+  font-size: 0.72rem;
+}
+
+.nav-search-clear.has-text {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.nav-socials {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.nav-socials a {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--surface-soft);
+  border: 1px solid var(--border-light);
+  color: var(--bg-black);
+  display: grid;
+  place-items: center;
+  font-size: 0.82rem;
+  transition: var(--transition);
+}
+
+.nav-socials a:hover {
+  background: var(--blue-bright);
+  border-color: var(--blue-bright);
+  color: var(--text-white);
+  transform: translateY(-2px);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.btn-nav-donate {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--bg-black);
+  color: var(--text-white);
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  border: 2px solid var(--bg-black);
+  white-space: nowrap;
+  transition: var(--transition);
+}
+
+.btn-nav-donate:hover {
+  background: var(--blue-bright);
+  border-color: var(--blue-bright);
+  transform: translateY(-1px);
+}
+
+.mobile-menu-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  border: 1px solid var(--border-light);
+  color: var(--bg-black);
+  font-size: 1.2rem;
+}
+
+/* Barra de Agenda Logo Abaixo da Nav */
+.mission-ticker-bar {
+  background-color: var(--surface-white);
+  border-bottom: 4px solid var(--blue-bright);
+  position: relative;
+  z-index: 850;
+}
+
+.mission-ticker-inner {
+  min-height: 62px;
+  padding: 9px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.mission-emblems {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.emblem-circle {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 0.9rem;
+  color: var(--text-white);
+}
+
+.emblem-blue {
+  background: var(--blue-bright);
+}
+
+.mission-schedule-info {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.3;
+}
+
+.mission-meta-line {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--blue-primary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.meta-pipe {
+  color: #94a3b8;
+}
+
+.mission-location-line {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--bg-black);
+  text-transform: uppercase;
+}
+
+.btn-mission-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--blue-bright);
+  color: var(--text-white);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 11px 22px;
+  border-radius: 2px;
+  text-transform: uppercase;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.btn-mission-action:hover {
+  background-color: var(--bg-black);
+  transform: translateY(-1px);
+}
+
+.btn-next-missions {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-muted-dark);
+}
+
+.next-missions-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.next-missions-circle {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background-color: var(--blue-bright);
+  color: var(--text-white);
+  display: grid;
+  place-items: center;
+  font-size: 0.72rem;
+  transition: transform 0.3s ease;
+}
+
+.btn-next-missions.open .next-missions-circle {
+  transform: rotate(180deg);
+}
+
+.upcoming-missions-drawer {
+  max-height: 0;
+  overflow: hidden;
+  background: var(--surface-soft);
+  border-top: 1px solid transparent;
+  transition: max-height 0.35s ease, border-color 0.25s ease;
+}
+
+.upcoming-missions-drawer.open {
+  max-height: 360px;
+  border-top-color: var(--border-light);
+}
+
+.upcoming-missions-grid {
+  padding: 18px 20px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.agenda-item {
+  background: var(--surface-white);
+  border: 1px solid var(--border-light);
+  border-left: 4px solid var(--blue-bright);
+  border-radius: 8px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  line-height: 1.45;
+}
+
+.agenda-date {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--blue-bright);
+}
+
+.agenda-item strong {
+  font-size: 0.84rem;
+  color: var(--bg-black);
+}
+
+.agenda-item small {
+  font-size: 0.78rem;
+  color: var(--text-muted-dark);
+}
+
+/* ==========================================================================
+   HERO COM IMAGEM DE BÍBLIA EM PNG NO FUNDO + ANIMAÇÕES
+   ========================================================================== */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes verseEnter {
+  from {
+    opacity: 0;
+    transform: translateX(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulseShimmer {
+  0%, 100% { opacity: 0.45; }
+  50% { opacity: 0.9; }
+}
+
+.anim-fade-up {
+  animation: fadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.anim-verse {
+  animation: verseEnter 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.bible-hero {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--bg-black);
+  color: var(--text-white);
+  padding: 52px 0;
+  border-bottom: 1px solid var(--border-dark);
+}
+
+.bible-hero-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  opacity: 0.36;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bible-hero-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    rgba(7, 11, 18, 0.88) 0%,
+    rgba(13, 21, 34, 0.72) 55%,
+    rgba(15, 41, 82, 0.78) 100%
+  );
+  pointer-events: none;
+  z-index: 1;
+}
+
+.bible-hero-inner {
+  position: relative;
+  z-index: 2;
+}
+
+.bible-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.73rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--blue-glow);
+  background: rgba(15, 41, 82, 0.72);
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  padding: 6px 13px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.bible-hero h1 {
+  font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+  font-weight: 900;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.bible-hero p {
+  color: var(--text-muted-light);
+  max-width: 700px;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.bible-hero p strong {
+  color: var(--text-white);
+}
+
+.quick-passages {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.quick-chip {
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(7, 11, 18, 0.68);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: var(--text-white);
+  font-size: 0.78rem;
+  font-weight: 700;
+  transition: var(--transition);
+}
+
+.quick-chip:hover {
+  background: var(--blue-bright);
+  border-color: var(--blue-glow);
+  transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   LEITOR DE CAPÍTULOS E VERSÍCULOS
+   ========================================================================== */
+
+.bible-reader-section {
+  padding: 36px 0 68px;
+}
+
+.bible-layout {
+  display: grid;
+  grid-template-columns: 325px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.bible-sidebar {
+  background: var(--surface-white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  box-shadow: 0 12px 32px rgba(7, 11, 18, 0.05);
+  position: sticky;
+  top: 94px;
+}
+
+.testament-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  background: var(--surface-soft);
+  padding: 5px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 18px;
+}
+
+.testament-tab {
+  padding: 9px 8px;
+  border-radius: 6px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: var(--text-muted-dark);
+  transition: var(--transition);
+}
+
+.testament-tab.active {
+  background: var(--blue-bright);
+  color: var(--text-white);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.28);
+}
+
+.sidebar-group {
+  margin-bottom: 18px;
+}
+
+.sidebar-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.sidebar-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted-dark);
+  margin-bottom: 6px;
+}
+
+.sidebar-label-row .sidebar-label {
+  margin-bottom: 0;
+}
+
+.chapters-count-badge {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--blue-bright);
+  background: var(--blue-soft-bg);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.bible-select {
+  width: 100%;
+  padding: 11px 12px;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-light);
+  background: var(--surface-white);
+  color: var(--text-dark);
+  font-family: inherit;
+  font-size: 0.94rem;
+  font-weight: 700;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bible-select:focus {
+  outline: none;
+  border-color: var(--blue-bright);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+}
+
+.chapters-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 6px;
+  max-height: 290px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.chapter-pill {
+  padding: 7px 0;
+  border-radius: 7px;
+  border: 1px solid var(--border-light);
+  background: var(--surface-soft);
+  color: var(--text-dark);
+  font-weight: 700;
+  font-size: 0.82rem;
+  transition: var(--transition);
+}
+
+.chapter-pill:hover {
+  border-color: var(--blue-bright);
+  color: var(--blue-bright);
+  transform: translateY(-1px);
+}
+
+.chapter-pill.active {
+  background: var(--bg-black);
+  border-color: var(--bg-black);
+  color: var(--text-white);
+}
+
+.sidebar-note {
+  background: var(--blue-soft-bg);
+  border: 1px solid rgba(37, 99, 235, 0.22);
+  border-radius: var(--radius-sm);
+  padding: 12px;
+  display: flex;
+  gap: 10px;
+  font-size: 0.78rem;
+  line-height: 1.55;
+  color: var(--text-dark);
+}
+
+.sidebar-note i {
+  color: var(--blue-bright);
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.bible-reading-card {
+  background: var(--surface-white);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 28px 32px;
+  box-shadow: 0 12px 32px rgba(7, 11, 18, 0.05);
+}
+
+.reading-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding-bottom: 20px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.reading-testament-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--blue-bright);
+  margin-bottom: 4px;
+}
+
+.reading-title-group h2 {
+  font-size: clamp(1.3rem, 2.2vw, 1.65rem);
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--bg-black);
+}
+
+.reading-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.font-size-controls {
+  display: inline-flex;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.ctrl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  background: var(--surface-soft);
+  color: var(--text-dark);
+  border-radius: var(--radius-sm);
+  transition: var(--transition);
+}
+
+.font-size-controls .ctrl-btn {
+  border-radius: 0;
+  border-right: 1px solid var(--border-light);
+}
+
+.font-size-controls .ctrl-btn:last-child {
+  border-right: none;
+}
+
+.ctrl-btn:hover {
+  background: #e2e8f0;
+}
+
+.ctrl-btn.primary {
+  background: var(--bg-black);
+  color: var(--text-white);
+}
+
+.ctrl-btn.primary:hover {
+  background: var(--blue-bright);
+  transform: translateY(-1px);
+}
+
+.verses-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.verse-item {
+  display: grid;
+  grid-template-columns: 36px 1fr 32px;
+  align-items: start;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-sm);
+  border-left: 3px solid transparent;
+  transition: background-color 0.22s ease, border-color 0.22s ease, opacity 0.22s ease;
+}
+
+.verse-item:hover {
+  background: var(--surface-soft);
+}
+
+.verse-item.verse-selected {
+  background: rgba(37, 99, 235, 0.09);
+  border-left-color: var(--blue-bright);
+}
+
+.verse-num {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.84rem;
+  font-weight: 800;
+  line-height: 1.75;
+  color: var(--blue-bright);
+}
+
+.verse-text {
+  color: var(--text-dark);
+  line-height: 1.78;
+}
+
+.copy-verse-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  color: var(--text-muted-dark);
+  display: grid;
+  place-items: center;
+  opacity: 0.6;
+  transition: var(--transition);
+}
+
+.verse-item:hover .copy-verse-btn,
+.copy-verse-btn:focus {
+  opacity: 1;
+  background: var(--surface-white);
+  color: var(--blue-bright);
+}
+
+.verse-search-match {
+  background: rgba(56, 189, 248, 0.16);
+  border-left-color: var(--blue-bright);
+}
+
+.verse-dimmed {
+  opacity: 0.25;
+}
+
+.verse-skeleton {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 0;
+  animation: pulseShimmer 1.4s infinite ease-in-out;
+}
+
+.skel-num {
+  height: 14px;
+  border-radius: 6px;
+  background: #dbeafe;
+}
+
+.skel-line {
+  height: 16px;
+  border-radius: 6px;
+  background: #e2e8f0;
+}
+
+.bible-alert {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 18px;
+  border-radius: var(--radius-md);
+  background: var(--surface-soft);
+  border: 1px solid var(--border-light);
+}
+
+.bible-alert i {
+  font-size: 1.3rem;
+  color: var(--blue-bright);
+  margin-top: 2px;
+}
+
+.bible-alert p {
+  font-size: 0.88rem;
+  color: var(--text-muted-dark);
+  margin: 4px 0 12px;
+}
+
+.retry-btn {
+  background: var(--blue-bright);
+  color: var(--text-white);
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.chapter-nav-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-light);
+}
+
+.chapter-step-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border-radius: var(--radius-sm);
+  background: var(--blue-bright);
+  color: var(--text-white);
+  font-weight: 700;
+  font-size: 0.88rem;
+  transition: var(--transition);
+}
+
+.chapter-step-btn:hover:not(:disabled) {
+  background: var(--bg-black);
+  transform: translateY(-1px);
+}
+
+.chapter-step-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+/* ==========================================================================
+   RODAPÉ
+   ========================================================================== */
+
+.site-footer {
+  background: var(--bg-black);
+  color: var(--text-white);
+  border-top: 2px solid var(--blue-bright);
+  line-height: 1.6;
+}
+
+.footer-inner {
+  padding: 56px 20px 38px;
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr 1fr;
+  gap: 36px;
+}
+
+.footer-brand p {
+  margin-top: 14px;
+  color: var(--text-muted-light);
+  font-size: 0.9rem;
+}
+
+.footer-brand strong {
+  color: var(--text-white);
+}
+
+.footer-links h4,
+.footer-contact h4 {
+  font-size: 0.95rem;
+  font-weight: 800;
+  margin-bottom: 14px;
+  color: var(--blue-glow);
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.footer-links a {
+  color: var(--text-muted-light);
+  font-size: 0.9rem;
+  transition: var(--transition);
+}
+
+.footer-links a:hover {
+  color: var(--text-white);
+  transform: translateX(4px);
+}
+
+.footer-contact p {
+  color: var(--text-muted-light);
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-contact i {
+  color: var(--blue-glow);
+}
+
+.footer-wa-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+  background: var(--blue-bright);
+  color: var(--text-white);
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+  font-size: 0.86rem;
+  transition: var(--transition);
+}
+
+.footer-wa-link:hover {
+  background: var(--blue-glow);
+  color: var(--bg-black);
+}
+
+.footer-bottom {
+  border-top: 1px solid var(--border-dark);
+  padding: 16px 0;
+  font-size: 0.82rem;
+  color: var(--text-muted-light);
+}
+
+.footer-bottom-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* ==========================================================================
+   BOTÕES FLUTUANTES: SUBIR AO TOPO E WHATSAPP
+   ========================================================================== */
+
+.floating-top-btn {
+  position: fixed;
+  left: 22px;
+  bottom: 22px;
+  z-index: 950;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--bg-black);
+  color: var(--text-white);
+  border: 2px solid var(--blue-glow);
+  box-shadow: 0 10px 24px rgba(7, 11, 18, 0.35);
+  display: grid;
+  place-items: center;
+  font-size: 1rem;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(14px);
+  transition: var(--transition);
+}
+
+.floating-top-btn.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.floating-top-btn:hover {
+  background: var(--blue-bright);
+  border-color: var(--text-white);
+  transform: translateY(-3px);
+}
+
+.floating-whatsapp-btn {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 950;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--whatsapp-green);
+  color: var(--text-white);
+  box-shadow: 0 12px 28px rgba(34, 197, 94, 0.42);
+  display: grid;
+  place-items: center;
+  font-size: 1.65rem;
+  transition: var(--transition);
+}
+
+.floating-whatsapp-btn:hover {
+  transform: scale(1.08) translateY(-2px);
+}
+
+/* ==========================================================================
+   RESPONSIVIDADE
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .nav-socials {
+    display: none;
+  }
+}
+
+@media (max-width: 960px) {
+  .bible-layout,
+  .footer-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .bible-sidebar {
+    position: static;
+  }
+
+  .upcoming-missions-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 780px) {
+  .mobile-menu-toggle {
+    display: grid;
+    place-items: center;
+  }
+
+  .nav-search-wrap {
+    display: none;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: var(--surface-white);
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 0 20px;
+    max-height: 0;
+    overflow: hidden;
+    border-bottom: 1px solid var(--border-light);
+    transition: max-height 0.3s ease, padding 0.3s ease;
+  }
+
+  .nav-links.open {
+    max-height: 360px;
+    padding: 14px 20px;
+  }
+
+  .nav-links a {
+    width: 100%;
+    padding: 11px 0;
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  .bible-reading-card {
+    padding: 20px 16px;
+  }
+}

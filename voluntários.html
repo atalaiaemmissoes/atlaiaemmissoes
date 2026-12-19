@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Seja Voluntário — Atalaia em Missões (CNPJ 36.617.964/0001-20). Cadastre-se para servir nas missões." />
+  <title>Voluntário | Atalaia em Missões</title>
+
+  <link rel="icon" type="image/png" href="ATALAIA2.png" />
+
+  <!-- Fontes e Ícones -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- CSS separado da página de voluntários -->
+  <link rel="stylesheet" href="voluntários.CSS" />
+</head>
+<body id="topo">
+
+  <!-- Barra de progresso ao rolar -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Barra Superior Institucional -->
+  <div class="top-utility-bar">
+    <div class="container top-utility-inner">
+      <div class="top-utility-left">
+        <span class="badge-live">JESUS TE AMA!</span>
+        <span class="cnpj-text">Missão: <strong>Nosso foco é pregar o evangelho de Jesus.</strong></span>
+      </div>
+      <div class="top-utility-right">
+        <a href="index.html#transparencia-mapa">Transparência</a>
+        <span>•</span>
+        <a href="index.html#como-ajudar">Como Ajudar</a>
+        <span>•</span>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navegação Principal -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo" aria-label="Atalaia em Missões - Início">
+        <img
+          src="ATALAIA1.png"
+          alt="Logo Atalaia em Missões"
+          class="brand-logo-img js-brand-logo-img"
+        />
+        <span class="brand-text">
+          <span class="brand-title">ATALAIA</span>
+          <span class="brand-subtitle">EM MISSÕES</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Menu principal">
+        <a href="index.html">Início</a>
+        <a href="doacoes.html">Doar</a>
+        <a href="imagens.html">Galeria</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html">Contato</a>
+        <a href="missoes.html">Missões</a>
+        <a href="biblia.html">|Bíblia</a>
+      </nav>
+
+      <!-- Redes Sociais na Nav -->
+      <div class="nav-socials" aria-label="Redes sociais">
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="index.html#doacao-section" class="btn-nav-donate">
+          <i class="fa-solid fa-heart"></i> DOE AGORA
+        </a>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Abrir menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+    <!-- Barra de Agenda Logo Abaixo da Nav -->
+  <section class="mission-ticker-bar" aria-label="Agenda da próxima missão">
+    <div class="container mission-ticker-inner">
+      <div class="mission-emblems">
+        <div class="emblem-circle emblem-blue" title="Campo Missionário">
+          <i class="fa-solid fa-location-dot"></i>
+        </div>
+      </div>
+
+      <div class="mission-schedule-info">
+        <div class="mission-meta-line">
+          <span>MISSÃO BAHIA 2027</span>
+          <span class="meta-pipe">|</span>
+          <span>De 14 de Janeiro</span>
+          <span class="meta-pipe">|</span>
+          <span>Até 25 de Janeiro</span>
+        </div>
+        <div class="mission-location-line">
+          SALVADOR • ANDORINHA
+        </div>
+      </div>
+
+      <a href="index.html#doacao-section" class="btn-mission-action">
+        PARTICIPAR
+      </a>
+
+      <button
+        type="button"
+        class="btn-next-missions"
+        id="toggleAgendaBtn"
+        aria-expanded="false"
+        aria-controls="upcomingMissionsDrawer"
+      >
+        <span class="next-missions-label">
+          PRÓXIMAS<br />MISSÕES
+        </span>
+        <span class="next-missions-circle">
+          <i class="fa-solid fa-chevron-down"></i>
+        </span>
+      </button>
+    </div>
+
+    <div class="upcoming-missions-drawer" id="upcomingMissionsDrawer" aria-hidden="true">
+      <div class="container upcoming-missions-grid">
+        <div class="agenda-item">
+          <span class="agenda-date">PRÓXIMA MISSÃO</span>
+          <strong>SEM PREVISÃO</strong>
+          <small>SEM PREVISÃO</small>
+        </div>
+        <div class="agenda-item">
+          <span class="agenda-date">1PRÓXIMA MISSÃO</span>
+          <strong>SEM PREVISÃO</strong>
+          <small>SEM PREVISÃO</small>
+        </div>
+        <div class="agenda-item">
+          <span class="agenda-date">PRÓXIMA MISSÃO</span>
+          <strong>SEM PREVISÃO</strong>
+          <small>SEM PREVISÃO</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conteúdo Principal -->
+  <main class="volunteer-page">
+
+    <!-- Hero Animado -->
+    <section class="volunteer-hero">
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+
+      <div class="container volunteer-hero-inner reveal-on-scroll">
+        <span class="volunteer-pill">
+          <i class="fa-solid fa-hands-praying"></i> CHAMADO MISSIONÁRIO • SEJA UM VOLUNTÁRIO
+        </span>
+        <h1>Faça Parte das Nossas Missões</h1>
+        <p>
+          Preencha seu cadastro para servir com amor, compromisso e propósito. Sua inscrição será encaminhada diretamente para a secretaria da <strong>Atalaia em Missões</strong>.
+        </p>
+
+        <div class="hero-highlights">
+          <div class="highlight-badge">
+            <i class="fa-solid fa-bolt"></i> Cadastro rápido e animado
+          </div>
+          <div class="highlight-badge">
+            <i class="fa-solid fa-envelope-circle-check"></i> Envio para secretariaatalaiaemmissoes@gmail.com
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção do Formulário -->
+    <section class="volunteer-form-section">
+      <div class="container volunteer-grid">
+
+        <!-- Coluna Lateral Informativa -->
+        <aside class="volunteer-aside reveal-on-scroll">
+          <div class="aside-card">
+            <span class="aside-tag">COMO FUNCIONA</span>
+            <h2>Sua disponibilidade transforma vidas</h2>
+            <p>
+              Após enviar o formulário, nossa equipe recebe seus dados e entra em contato para alinhar etapas, orientações e próximos campos missionários.
+            </p>
+
+            <ul class="aside-steps">
+              <li>
+                <span class="step-num">01</span>
+                <div>
+                  <strong>Preencha seus dados pessoais</strong>
+                  <small>Nome completo, idade, e-mail e telefone com WhatsApp.</small>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">02</span>
+                <div>
+                  <strong>Informe sua caminhada de fé</strong>
+                  <small>Se é evangélico(a), sua denominação e se possui filhos.</small>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">03</span>
+                <div>
+                  <strong>Envio direto à secretaria</strong>
+                  <small>Encaminhado para secretariaatalaiaemmissoes@gmail.com.</small>
+                </div>
+              </li>
+            </ul>
+
+            <div class="aside-direct-box">
+              <span>Dúvidas sobre o voluntariado?</span>
+              <a
+                href="https://wa.me/5531975694706?text=Ol%C3%A1%2C%20gostaria%20de%20tirar%20d%C3%BAvidas%20sobre%20o%20cadastro%20de%20volunt%C3%A1rios%20da%20Atalaia%20em%20Miss%C3%B5es."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="aside-wa-btn"
+              >
+                <i class="fa-brands fa-whatsapp"></i> Chamar (31) 97569-4706
+              </a>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Formulário de Cadastro de Voluntário -->
+        <div class="volunteer-form-card reveal-on-scroll">
+          <div class="form-card-header">
+            <span class="form-kicker"><i class="fa-solid fa-user-plus"></i> FORMULÁRIO DE INSCRIÇÃO</span>
+            <h2>Cadastro de Voluntário</h2>
+            <p>Todos os campos obrigatórios estão marcados com <strong>*</strong>.</p>
+          </div>
+
+          <form id="volunteerForm" class="volunteer-form" novalidate>
+            <div class="form-row-2">
+              <div class="field-group">
+                <label for="fullName">Nome completo *</label>
+                <div class="input-icon-wrap">
+                  <i class="fa-regular fa-user"></i>
+                  <input
+                    type="text"
+                    id="fullName"
+                    name="Nome completo"
+                    placeholder="Digite seu nome completo"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="age">Idade *</label>
+                <div class="input-icon-wrap">
+                  <i class="fa-regular fa-calendar"></i>
+                  <input
+                    type="number"
+                    id="age"
+                    name="Idade"
+                    min="14"
+                    max="110"
+                    placeholder="Ex.: 28"
+                    required
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field-group">
+                <label for="email">E-mail *</label>
+                <div class="input-icon-wrap">
+                  <i class="fa-regular fa-envelope"></i>
+                  <input
+                    type="email"
+                    id="email"
+                    name="E-mail"
+                    placeholder="seuemail@exemplo.com"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="phone">Número de telefone *</label>
+                <div class="input-icon-wrap">
+                  <i class="fa-solid fa-phone"></i>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="Número de telefone"
+                    placeholder="(31) 97569-4706"
+                    required
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field-group">
+                <label for="isEvangelical">Você é evangélico(a)? *</label>
+                <div class="input-icon-wrap">
+                  <i class="fa-solid fa-church"></i>
+                  <select id="isEvangelical" name="É evangélico(a)?" required>
+                    <option value="" selected disabled>Selecione uma opção</option>
+                    <option value="Sim">Sim</option>
+                    <option value="Não">Não</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="denomination">Qual denominação? *</label>
+                <div class="input-icon-wrap">
+                  <i class="fa-solid fa-cross"></i>
+                  <input
+                    type="text"
+                    id="denomination"
+                    name="Qual denominação?"
+                    placeholder="Ex.: Batista, Presbiteriana, Assembleia, ou 'Não se aplica'"
+                    required
+                  />
+                </div>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label-block">Você tem filhos? *</span>
+              <div class="choice-pills" role="radiogroup" aria-label="Você tem filhos?">
+                <label class="choice-pill">
+                  <input type="radio" name="Tem filhos?" value="Sim" required />
+                  <span><i class="fa-solid fa-check"></i> Sim</span>
+                </label>
+                <label class="choice-pill">
+                  <input type="radio" name="Tem filhos?" value="Não" required />
+                  <span><i class="fa-solid fa-xmark"></i> Não</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field-group" id="childrenDetailsWrap" hidden>
+              <label for="childrenCount">Se sim, quantos filhos ou observação sobre eles?</label>
+              <div class="input-icon-wrap">
+                <i class="fa-solid fa-children"></i>
+                <input
+                  type="text"
+                  id="childrenCount"
+                  name="Detalhes dos filhos"
+                  placeholder="Ex.: 2 filhos (7 e 11 anos)"
+                />
+              </div>
+            </div>
+
+            <div class="form-feedback" id="formFeedback" aria-live="polite"></div>
+
+            <button type="submit" class="btn-submit-volunteer" id="submitVolunteerBtn">
+              <span class="btn-submit-content">
+                <i class="fa-solid fa-paper-plane"></i>
+                <span id="submitBtnLabel">Enviar Cadastro de Voluntário</span>
+              </span>
+              <span class="btn-shine" aria-hidden="true"></span>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="site-footer" id="contato">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+          <img
+            src="#"
+            alt="Logo Atalaia em Missões"
+            class="brand-logo-img js-brand-logo-img"
+          />
+          <span class="brand-text">
+            <span class="brand-title">ATALAIA</span>
+            <span class="brand-subtitle">EM MISSÕES</span>
+          </span>
+        </a>
+        <p>
+          Instituição comprometida com missões, cuidado humano e transparência.
+          <br />ENDEREÇO: <strong>Rua Nossa Senhora de Fátima, Belo Horizonte, CEP: 30230-000</strong> • Minas Gerais, Brasil.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <a href="Index.html">Início</a>
+        <a href="index.html#doacao-section">Doar</a>
+        <a href="index.html#banco-imagens">Galeria</a>
+        <a href="index.html#sobre-missao">Sobre</a>
+        <a href="contato.html" class="active" aria-current="page">Contato</a>
+        <a href="missoes.html">Missões</a>
+        <a href="biblia.html">Bíblia</a>
+       
+      </div>
+
+      <div class="footer-contact">
+        <h4>Atendimento</h4>
+        <p><i class="fa-solid fa-building-columns"></i>Casa Internacional de Missoes</p>
+        <p><i class="fa-solid fa-location-dot"></i> Belo horizonte — MG</p>
+        <p><i class="fa-solid fa-envelope"></i> secretariaatalaiaemmissoes@gmail.com</p>
+        <a
+          href="https://wa.me/5531975694706?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20a%20Atalaia%20em%20Miss%C3%B5es%20(CNPJ%2036.617.964%2F0001-20)."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-wa-link"
+        >
+          <i class="fa-brands fa-whatsapp"></i> Falar no WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© <span id="currentYear">2026</span> Atalaia em Missões. Todos os direitos reservados.</span>
+        <span>Instituição sem fins lucrativos.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante de Subir ao Topo -->
+  <button type="button" class="floating-top-btn" id="scrollTopBtn" aria-label="Subir ao topo" title="Subir ao topo">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- Botão Flutuante de WhatsApp: (31) 97569-4706 -->
+  <a
+    href="https://wa.me/5531975694706?text=Ol%C3%A1%21%20Gostaria%20de%20falar%20com%20a%20Atalaia%20em%20Miss%C3%B5es%20sobre%20voluntariado."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-whatsapp-btn"
+    aria-label="Falar pelo WhatsApp (31) 97569-4706"
+    title="WhatsApp: (31) 97569-4706"
+  >
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script>
+    const TARGET_EMAIL = "secretariaatalaiaemmissoes@gmail.com";
+
+    // Revelação animada ao rolar
+    const revealElements = document.querySelectorAll(".reveal-on-scroll");
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    revealElements.forEach((el) => observer.observe(el));
+
+    // Mostrar campo opcional de detalhes quando marcar "Sim" para filhos
+    const childrenRadios = document.querySelectorAll('input[name="Tem filhos?"]');
+    const childrenDetailsWrap = document.getElementById("childrenDetailsWrap");
+    childrenRadios.forEach((radio) => {
+      radio.addEventListener("change", () => {
+        const hasChildren = document.querySelector('input[name="Tem filhos?"]:checked')?.value === "Sim";
+        childrenDetailsWrap.hidden = !hasChildren;
+      });
+    });
+
+    // Envio do formulário para secretariaatalaiaemmissoes@gmail.com
+    const volunteerForm = document.getElementById("volunteerForm");
+    const submitBtn = document.getElementById("submitVolunteerBtn");
+    const submitBtnLabel = document.getElementById("submitBtnLabel");
+    const formFeedback = document.getElementById("formFeedback");
+
+    function showFeedback(type, message) {
+      formFeedback.className = `form-feedback show ${type}`;
+      formFeedback.innerHTML = message;
+    }
+
+    volunteerForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const fullName = document.getElementById("fullName").value.trim();
+      const age = document.getElementById("age").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const isEvangelical = document.getElementById("isEvangelical").value;
+      const denomination = document.getElementById("denomination").value.trim();
+      const hasChildren = document.querySelector('input[name="Tem filhos?"]:checked')?.value || "";
+      const childrenDetails = document.getElementById("childrenCount").value.trim();
+
+      if (!fullName || !age || !email || !phone || !isEvangelical || !denomination || !hasChildren) {
+        showFeedback(
+          "error",
+          '<i class="fa-solid fa-circle-exclamation"></i> Por favor, preencha todos os campos obrigatórios antes de enviar.'
+        );
+        return;
+      }
+
+      const payload = {
+        _subject: `Novo Cadastro de Voluntário — ${fullName}`,
+        _template: "table",
+        "Nome completo": fullName,
+        "Idade": age,
+        "E-mail": email,
+        "Número de telefone": phone,
+        "É evangélico(a)?": isEvangelical,
+        "Qual denominação?": denomination,
+        "Tem filhos?": hasChildren,
+        "Detalhes dos filhos": hasChildren === "Sim" ? (childrenDetails || "Não informado") : "Não se aplica"
+      };
+
+      submitBtn.disabled = true;
+      const originalLabel = submitBtnLabel.textContent;
+      submitBtnLabel.textContent = "Enviando...";
+      formFeedback.className = "form-feedback";
+      formFeedback.innerHTML = "";
+
+      try {
+        const res = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(TARGET_EMAIL)}`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Accept": "application/json"
+          },
+          body: JSON.stringify(payload)
+        });
+
+        const data = await res.json().catch(() => ({}));
+
+        if (res.ok && (data.success === "true" || data.success === true || !data.message?.toLowerCase().includes("error"))) {
+          showFeedback(
+            "success",
+            `<i class="fa-solid fa-circle-check"></i> Cadastro enviado com sucesso para <strong>${TARGET_EMAIL}</strong>! Que Deus abençoe seu serviço.`
+          );
+          volunteerForm.reset();
+          childrenDetailsWrap.hidden = true;
+        } else {
+          throw new Error(data.message || "Falha no envio direto.");
+        }
+      } catch (_) {
+        // Fallback via mailto caso o serviço externo exija ativação prévia do e-mail
+        const bodyLines = [
+          "NOVO CADASTRO DE VOLUNTÁRIO — ATALAIA EM MISSÕES",
+          `Nome completo: ${fullName}`,
+          `Idade: ${age}`,
+          `E-mail: ${email}`,
+          `Número de telefone: ${phone}`,
+          `É evangélico(a)? ${isEvangelical}`,
+          `Qual denominação? ${denomination}`,
+          `Tem filhos? ${hasChildren}`,
+          `Detalhes dos filhos: ${hasChildren === "Sim" ? (childrenDetails || "Não informado") : "Não se aplica"}`
+        ].join("\n");
+
+        const mailtoLink = `mailto:${TARGET_EMAIL}?subject=${encodeURIComponent(`Novo Voluntário: ${fullName}`)}&body=${encodeURIComponent(bodyLines)}`;
+
+        showFeedback(
+          "info",
+          `<i class="fa-solid fa-envelope-open-text"></i> Se o envio automático não concluiu, clique para abrir seu e-mail direto para <strong>${TARGET_EMAIL}</strong>: <a href="${mailtoLink}" class="feedback-mailto-link">Abrir E-mail Agora</a>`
+        );
+      } finally {
+        submitBtn.disabled = false;
+        submitBtnLabel.textContent = originalLabel;
+      }
+    });
+
+    // Progresso da página + botão subir ao topo
+    const progressBar = document.getElementById("scrollProgressBar");
+    const scrollTopBtn = document.getElementById("scrollTopBtn");
+
+    window.addEventListener("scroll", () => {
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
+      progressBar.style.width = `${pct}%`;
+
+      if (window.scrollY > 260) {
+        scrollTopBtn.classList.add("visible");
+      } else {
+        scrollTopBtn.classList.remove("visible");
+      }
+    });
+
+    scrollTopBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    // Menu mobile e gaveta de próximas missões
+    const mobileMenuToggle = document.getElementById("mobileMenuToggle");
+    const navLinks = document.getElementById("navLinks");
+    mobileMenuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("open");
+    });
+
+    const toggleAgendaBtn = document.getElementById("toggleAgendaBtn");
+    const upcomingMissionsDrawer = document.getElementById("upcomingMissionsDrawer");
+    toggleAgendaBtn.addEventListener("click", () => {
+      const isOpen = upcomingMissionsDrawer.classList.toggle("open");
+      toggleAgendaBtn.classList.toggle("open", isOpen);
+      toggleAgendaBtn.setAttribute("aria-expanded", String(isOpen));
+      upcomingMissionsDrawer.setAttribute("aria-hidden", String(!isOpen));
+    });
+
+    // Logo PNG com ocultação automática se o arquivo não carregar
+    document.querySelectorAll(".js-brand-logo-img").forEach((img) => {
+      const handleError = () => { img.style.display = "none"; };
+      const handleLoad = () => { img.style.display = "block"; };
+      if (img.complete && img.naturalWidth > 0) handleLoad();
+      else handleError();
+      img.addEventListener("load", handleLoad);
+      img.addEventListener("error", handleError);
+    });
+  </script>
+</body>
+</html>
